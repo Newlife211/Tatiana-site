@@ -1,0 +1,14 @@
+{
+  "name": "kiryanova-site",
+  "version": "1.0.0",
+  "description": "Tatiana Kiryanova — kinesics & nonverbal communication expert website with AI consultant, admin panel and social autoposting",
+  "main": "server.js",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "build:static": "node scripts/build-static.js",
+    "test": "node scripts/smoke-test.js"
+  },
+  "engines": { "node": ">=18" },
+  "license": "UNLICENSED"
+}

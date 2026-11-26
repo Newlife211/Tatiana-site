@@ -1,0 +1,9 @@
+.env
+node_modules
+data/content.json
+data/leads.json
+data/posts.json
+data/backups
+public/uploads/*
+!public/uploads/.gitkeep
+dist

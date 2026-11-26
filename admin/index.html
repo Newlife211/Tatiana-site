@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Админ-панель · Tatyana Kiriyanova</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+<div id="login" class="login" hidden>
+  <form class="login-box">
+    <span class="mark">TK</span>
+    <h1>Админ-панель</h1>
+    <p>Behavioral Intelligence System</p>
+    <input type="password" name="password" placeholder="Пароль" autocomplete="current-password" required>
+    <button class="b primary">Войти</button>
+    <p class="err"></p>
+  </form>
+</div>
+
+<div id="app" class="app" hidden>
+  <aside class="side">
+    <div class="brand"><span class="mark">TK</span><div><b>Tatyana Kiriyanova</b><small>Админ-панель</small></div></div>
+    <nav>
+      <a data-tab="dash" class="on">◎ Обзор</a>
+      <a data-tab="leads">✉ Заявки <span class="badge" id="newLeads"></span></a>
+      <a data-tab="posts">⇪ Автопостинг</a>
+      <a data-tab="media">▶ Медиа</a>
+      <a data-tab="pricing">€ Услуги и цены</a>
+      <a data-tab="texts">¶ Тексты и SEO</a>
+      <a data-tab="faq">? FAQ и отзывы</a>
+      <a data-tab="bot">◉ ИИ-консультант</a>
+      <a data-tab="json">{ } JSON</a>
+    </nav>
+    <div class="side-foot">
+      <a href="/ru/" target="_blank">Открыть сайт ↗</a>
+      <a href="#" id="logout">Выйти</a>
+    </div>
+  </aside>
+  <main class="main">
+    <header class="top">
+      <h2 id="tabTitle">Обзор</h2>
+      <div class="top-r"><span id="dirty" class="dirty" hidden>Есть несохранённые изменения</span><button class="b primary" id="save" disabled>Сохранить на сайте</button></div>
+    </header>
+    <section id="view" class="view"></section>
+  </main>
+</div>
+<div id="toast" class="toast"></div>
+<script src="admin.js"></script>
+</body>
+</html>
