@@ -1,5 +1,5 @@
 'use strict';
-/*  Tatyana Kiriyanova — website server (zero dependencies, Node 18+)
+/*  Tatiana Kiriyanova — website server (zero dependencies, Node 18+)
     - SSR bilingual site (/ru/, /en/) with SEO, sitemap, robots
     - Leads & orders -> Telegram group
     - AI consultant (/api/chat) with lead capture
@@ -21,7 +21,7 @@ const crypto = require('crypto');
 })();
 
 const store = require('./lib/store');
-const { render } = require('./lib/render');
+const { renderPage, listPages } = require('./lib/render');
 const tg = require('./lib/telegram');
 const ai = require('./lib/ai');
 const social = require('./lib/social');
@@ -77,19 +77,22 @@ function authed(req) { const h = req.headers.authorization || ''; return verify(
 
 // ---- SSR cache ----
 let htmlCache = {};
-function page(lang) {
-  if (!htmlCache[lang]) {
+function analyticsTags() {
+  return [
+    process.env.GA_ID && `<script async src="https://www.googletagmanager.com/gtag/js?id=${process.env.GA_ID}"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','${process.env.GA_ID}');</script>`,
+    process.env.YM_ID && `<script>window.__YM=${Number(process.env.YM_ID)};(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};m[i].l=1*new Date();k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})(window,document,"script","https://mc.yandex.ru/metrika/tag.js","ym");ym(${Number(process.env.YM_ID)},"init",{clickmap:true,trackLinks:true,accurateTrackBounce:true});</script>`,
+    process.env.GOOGLE_VERIFY && `<meta name="google-site-verification" content="${process.env.GOOGLE_VERIFY}">`,
+    process.env.YANDEX_VERIFY && `<meta name="yandex-verification" content="${process.env.YANDEX_VERIFY}">`
+  ].filter(Boolean).join('\n');
+}
+function page(lang, p = '') {
+  const key = lang + ':' + p;
+  if (!(key in htmlCache)) {
     const content = store.read('content');
     if (process.env.SITE_URL) content.site.url = process.env.SITE_URL;
-    const analytics = [
-      process.env.GA_ID && `<script async src="https://www.googletagmanager.com/gtag/js?id=${process.env.GA_ID}"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','${process.env.GA_ID}');</script>`,
-      process.env.YM_ID && `<script>window.__YM=${Number(process.env.YM_ID)};(function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};m[i].l=1*new Date();k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})(window,document,"script","https://mc.yandex.ru/metrika/tag.js","ym");ym(${Number(process.env.YM_ID)},"init",{clickmap:true,trackLinks:true,accurateTrackBounce:true,webvisor:true});</script>`,
-      process.env.GOOGLE_VERIFY && `<meta name="google-site-verification" content="${process.env.GOOGLE_VERIFY}">`,
-      process.env.YANDEX_VERIFY && `<meta name="yandex-verification" content="${process.env.YANDEX_VERIFY}">`
-    ].filter(Boolean).join('\n');
-    htmlCache[lang] = render(content, lang, { analytics });
+    htmlCache[key] = renderPage(content, lang, p, { analytics: analyticsTags() });
   }
-  return htmlCache[lang];
+  return htmlCache[key];
 }
 
 // ---- static ----
@@ -112,7 +115,10 @@ function serveStatic(req, res, root, rel) {
 function productName(id) {
   const c = store.read('content');
   const p = [...c.programs.items, ...c.corporate.tiers].find(x => x.id === id);
-  return p ? (p.name.ru || p.name.en) : (id === 'consult' ? 'Бесплатная консультация' : id === 'corporate' ? 'Корпоративный запрос (КП)' : id);
+  if (p) return `${p.name.ru} — ${(p.sub || {}).ru || ''}`;
+  const m = String(id || '').match(/^extra-(\d+)$/);
+  if (m && c.corporate.extras[+m[1]]) return c.corporate.extras[+m[1]].name.ru;
+  return { undecided: 'Не определился — нужна помощь с выбором', speaking: 'Приглашение выступить', consult: 'Обсуждение задачи' }[id] || id;
 }
 async function notifyLead(lead, extraText) {
   const token = process.env.TELEGRAM_BOT_TOKEN, chat = process.env.TELEGRAM_LEADS_CHAT_ID;
@@ -131,15 +137,18 @@ async function notifyPost(post) {
 }
 
 function saveLead(body, type) {
+  const content = store.read('content');
+  const corpIds = (content.corporate.tiers || []).map(t => t.id);
   const lead = {
     id: uid(), type, status: 'new', createdAt: new Date().toISOString(),
-    name: clean(body.name, 100), contact: clean(body.contact, 120), company: clean(body.company, 120),
-    product: clean(body.product, 60) || 'consult', format: clean(body.format, 40), date: clean(body.date || body.time, 120),
+    name: clean(body.name, 100), contact: clean(body.contact, 120), company: clean(body.company, 160), position: clean(body.position, 120),
+    team: clean(body.team, 20), product: clean(body.product, 60) || 'undecided', format: clean(body.format, 40), date: clean(body.date || body.time, 120),
+    event: clean(body.event, 200), audience: clean(body.audience, 200),
     message: clean(body.message, 2000), need: clean(body.need, 800), summary: clean(body.summary, 1200),
-    lang: body.lang === 'en' ? 'en' : 'ru', page: clean(body.page, 300),
+    lang: body.lang === 'en' ? 'en' : 'ru', page: clean(body.page, 300), consent: body.consent === true || body.consent === 'on',
     utm: body.utm && typeof body.utm === 'object' ? Object.fromEntries(Object.entries(body.utm).slice(0, 6).map(([k, v]) => [clean(k, 30), clean(v, 100)])) : {}
   };
-  if (lead.product === 'corporate' || (store.read('content').corporate.tiers || []).some(t => t.id === lead.product)) lead.segment = 'b2b'; else lead.segment = 'b2c';
+  lead.segment = type === 'speaker' ? 'speaker' : (type === 'corporate' || body.segment === 'corporate' || corpIds.includes(lead.product) || /^extra-/.test(lead.product)) ? 'b2b' : 'b2c';
   store.append('leads', lead);
   return lead;
 }
@@ -154,9 +163,11 @@ const server = http.createServer(async (req, res) => {
       const lang = /^en/i.test(req.headers['accept-language'] || '') ? 'en' : 'ru';
       return send(res, 302, '', { Location: '/' + lang + '/' });
     }
-    if (req.method === 'GET' && (p === '/ru/' || p === '/en/' || p === '/ru' || p === '/en')) {
-      if (!p.endsWith('/')) return send(res, 301, '', { Location: p + '/' });
-      return send(res, 200, page(p.slice(1, 3)), { 'Content-Type': MIME['.html'], 'Cache-Control': 'public, max-age=300' });
+    const pm = req.method === 'GET' && p.match(/^\/(ru|en)(\/.*)?$/);
+    if (pm) {
+      if (!p.endsWith('/')) return send(res, 301, '', { Location: p + '/' + url.search });
+      const html = page(pm[1], (pm[2] || '').replace(/^\/|\/$/g, ''));
+      if (html) return send(res, 200, html, { 'Content-Type': MIME['.html'], 'Cache-Control': 'public, max-age=300' });
     }
     if (req.method === 'GET' && p === '/robots.txt') {
       const base = (process.env.SITE_URL || `http://${req.headers.host}`).replace(/\/$/, '');
@@ -165,7 +176,8 @@ const server = http.createServer(async (req, res) => {
     if (req.method === 'GET' && p === '/sitemap.xml') {
       const base = (process.env.SITE_URL || `http://${req.headers.host}`).replace(/\/$/, '');
       const last = new Date(fs.statSync(path.join(store.DATA, 'content.json')).mtime).toISOString().slice(0, 10);
-      const urls = ['ru', 'en'].map(l => `<url><loc>${base}/${l}/</loc><lastmod>${last}</lastmod><changefreq>weekly</changefreq><priority>1.0</priority><xhtml:link rel="alternate" hreflang="ru" href="${base}/ru/"/><xhtml:link rel="alternate" hreflang="en" href="${base}/en/"/></url>`).join('');
+      const pages = listPages(store.read('content'));
+      const urls = pages.map(pg => ['ru', 'en'].map(l => `<url><loc>${base}/${l}/${pg ? pg + '/' : ''}</loc><lastmod>${last}</lastmod><changefreq>${pg ? 'monthly' : 'weekly'}</changefreq><priority>${pg ? (pg.includes('/') ? '0.7' : '0.8') : '1.0'}</priority><xhtml:link rel="alternate" hreflang="ru" href="${base}/ru/${pg ? pg + '/' : ''}"/><xhtml:link rel="alternate" hreflang="en" href="${base}/en/${pg ? pg + '/' : ''}"/></url>`).join('')).join('');
       return send(res, 200, `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">${urls}</urlset>`, { 'Content-Type': MIME['.xml'] });
     }
 
@@ -175,8 +187,9 @@ const server = http.createServer(async (req, res) => {
       const body = await readBody(req);
       if (body.website) return json(res, 200, { ok: true }); // honeypot
       if (!clean(body.name) || !clean(body.contact)) return json(res, 400, { error: 'name and contact are required' });
-      const type = ['contact', 'order', 'chat'].includes(body.type) ? body.type : 'contact';
-      const lead = saveLead(body, body.product === 'corporate' ? 'corporate' : type);
+      const type = ['individual', 'corporate', 'speaker', 'order', 'chat'].includes(body.type) ? body.type : 'individual';
+      if (type !== 'chat' && !(body.consent === true || body.consent === 'on')) return json(res, 400, { error: 'consent is required' });
+      const lead = saveLead(body, type);
       const sent = await notifyLead(lead);
       return json(res, 200, { ok: true, id: lead.id, delivered: sent });
     }
@@ -189,7 +202,7 @@ const server = http.createServer(async (req, res) => {
       const lang = body.lang === 'en' ? 'en' : 'ru';
       const out = await ai.chat(store.read('content'), sid, msg, lang);
       if (out.lead) {
-        const lead = saveLead(Object.assign({}, out.lead, { lang, page: body.page, utm: body.utm }), 'chat');
+        const lead = saveLead(Object.assign({}, out.lead, { lang, page: body.page, utm: body.utm, consent: true }), 'chat');
         notifyLead(lead, out.transcript);
       }
       return json(res, 200, { reply: out.reply, quick: out.quick || [], booked: !!out.lead });
@@ -264,7 +277,7 @@ const server = http.createServer(async (req, res) => {
         return json(res, 200, { path: '/uploads/' + name });
       }
       if (seg[0] === 'test-telegram' && req.method === 'POST') {
-        const ok = await notifyLead({ type: 'contact', name: 'Тест', contact: '@test', message: 'Проверка подключения из админ-панели', lang: 'ru', page: 'admin', createdAt: new Date().toISOString(), product: 'consult' });
+        const ok = await notifyLead({ type: 'individual', name: 'Тест', contact: '@test', message: 'Проверка подключения из админ-панели', lang: 'ru', page: 'admin', createdAt: new Date().toISOString(), product: 'undecided' });
         return json(res, ok ? 200 : 500, { ok });
       }
       if (seg[0] === 'ai-draft' && req.method === 'POST') {

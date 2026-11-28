@@ -13,10 +13,13 @@ server.listen(0, async () => {
     assert((await (await fetch(base + '/robots.txt')).text()).includes('Sitemap'));
     assert.equal((await fetch(base + '/img/hero.webp')).status, 200);
     assert.equal((await fetch(base + '/../server.js')).status, 404);
-    let r = await j('POST', '/api/lead', { name: 'Тест', contact: '+37060000000', product: 'presence', type: 'order', lang: 'ru' }); assert.equal(r.s, 200);
+    let r = await j('POST', '/api/lead', { name: 'Тест', contact: '+37060000000', product: 'presence-code', type: 'order', lang: 'ru', consent: true }); assert.equal(r.s, 200);
+    r = await j('POST', '/api/lead', { name: 'Тест', contact: '+37060000000', product: 'case-lab', type: 'corporate', company: 'ACME', lang: 'ru' }); assert.equal(r.s, 400, 'consent required');
+    for (const pg of ['individual/presence-advisory', 'business/case-lab', 'methodology', 'about', 'cases', 'media', 'contact', 'privacy']) assert.equal((await fetch(base + '/en/' + pg + '/')).status, 200, pg);
+    assert.equal((await fetch(base + '/ru/nope/')).status, 404);
     r = await j('POST', '/api/lead', { name: '', contact: '' }); assert.equal(r.s, 400);
     const sid = 'smoke' + Date.now();
-    for (const m of ['Хочу увереннее вести переговоры', 'Да, записаться', 'Анна', '@anna_test', 'завтра после 15']) r = await j('POST', '/api/chat', { sessionId: sid, message: m, lang: 'ru' });
+    for (const m of ['Для себя', 'Скоро важные переговоры', 'Да, передать запрос', 'Анна', '@anna_test']) r = await j('POST', '/api/chat', { sessionId: sid, message: m, lang: 'ru' });
     assert.equal(r.b.booked, true, 'chat should book');
     assert.equal((await j('POST', '/api/admin/login', { password: 'wrong' })).s, 401);
     const tok = (await j('POST', '/api/admin/login', { password: process.env.ADMIN_PASSWORD })).b.token; assert(tok);

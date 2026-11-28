@@ -91,7 +91,7 @@
   };
   addEventListener('beforeunload', e => { if (dirty) { e.preventDefault(); e.returnValue = ''; } });
 
-  const TITLES = { dash: 'Обзор', leads: 'Заявки', posts: 'Автопостинг в соцсети', media: 'Медиа: события, выступления, эфиры', pricing: 'Услуги и цены', texts: 'Тексты сайта и SEO', faq: 'FAQ и отзывы', bot: 'ИИ-консультант', json: 'Расширенный редактор (JSON)' };
+  const TITLES = { dash: 'Обзор', leads: 'Заявки', posts: 'Автопостинг в соцсети', media: 'Медиа: события, выступления, эфиры', pricing: 'Услуги и цены', texts: 'Тексты сайта и SEO', faq: 'FAQ', cases: 'Кейсы (Cases & Results)', bot: 'BIS Assistant', json: 'Расширенный редактор (JSON)' };
   $$('.side nav a').forEach(a => a.onclick = () => { tab = a.dataset.tab; $$('.side nav a').forEach(x => x.classList.toggle('on', x === a)); render(); });
 
   function render() { $('#tabTitle').textContent = TITLES[tab]; VIEWS[tab](); }
@@ -126,7 +126,7 @@
     $$('[data-go]').forEach(a => a.onclick = () => $(`.side nav a[data-tab=${a.dataset.go}]`).click());
   };
 
-  const typeLabel = t => ({ contact: 'Форма', order: 'Онлайн-заказ', chat: 'ИИ-консультант', corporate: 'B2B-запрос' }[t] || t);
+  const typeLabel = t => ({ individual: 'Индивидуально', contact: 'Форма', order: 'Запрос программы', chat: 'BIS Assistant', corporate: 'Корпоративный', speaker: 'Выступление' }[t] || t);
   const STATUSES = { new: 'Новая', work: 'В работе', booked: 'Консультация назначена', won: 'Клиент', lost: 'Отказ' };
   const statusLabel = s => STATUSES[s] || s;
 
@@ -245,7 +245,7 @@
     const items = C.media.items;
     const types = { event: 'Событие', talk: 'Выступление', live: 'Эфир', interview: 'Интервью', article: 'Статья' };
     view.innerHTML = `<div class="panel" style="margin-bottom:16px"><div class="grid g2">${bi('Заголовок раздела', 'media.title')}${bi('Подзаголовок', 'media.subtitle')}</div></div>
-      <div class="row between" style="margin-bottom:12px"><p class="muted">Материалы сортируются на сайте по дате (новые сверху). Не забудьте нажать «Сохранить на сайте».</p><button class="b gold" id="addM">+ Добавить материал</button></div>
+      <div class="row between" style="margin-bottom:12px"><p class="muted">Указывайте только реальные даты и события. Без фото на сайте показывается аккуратная заглушка «Фото мероприятия будет добавлено».</p><button class="b gold" id="addM">+ Добавить материал</button></div>
       ${items.map((m, i) => `<details class="card-edit" ${m._new ? 'open' : ''}><summary><span>${esc(m.title.ru || 'Без названия')} <span class="muted" style="font:13px var(--sans)">· ${esc(types[m.type] || m.type)} · ${esc(m.date)}</span></span><button class="b sm danger" data-del="${i}">Удалить</button></summary>
         <div class="grid g3"><label class="f"><span>Тип</span><select data-path="media.items.${i}.type">${Object.entries(types).map(([k, v]) => `<option value="${k}">${v}</option>`).join('')}</select></label>${field('Дата', `media.items.${i}.date`, 'date')}<label class="f"><span>Изображение</span><div class="row"><button class="b sm" data-upload="media.items.${i}.image">Загрузить</button><input data-path="media.items.${i}.image" placeholder="/uploads/…"></div></label></div>
         ${m.image ? `<img class="thumb" style="max-width:260px" src="${esc(m.image)}" alt="">` : ''}
@@ -259,70 +259,87 @@
 
   // ----- pricing -----
   VIEWS.pricing = () => {
-    const card = (path, it, i, corp) => `<details class="card-edit"><summary><span>${esc(it.name.ru)} <span class="muted" style="font:14px var(--sans)">· ${it.price == null ? 'по запросу' : (it.priceFrom ? 'от ' : '') + esc(it.price) + ' €'}${it.featured ? ' · ★' : ''}</span></span><button class="b sm danger" data-del="${path}|${i}">Удалить</button></summary>
-      <div class="grid g4">${field('ID (латиницей)', `${path}.${i}.id`)}${field('Цена, € (пусто — «по запросу»)', `${path}.${i}.price`, 'number')}<label class="f"><span>«от» перед ценой</span><input type="checkbox" data-path="${path}.${i}.priceFrom"></label><label class="f"><span>Выделить карточку</span><input type="checkbox" data-path="${path}.${i}.featured"></label></div>
-      ${bi('Название', `${path}.${i}.name`)}${corp ? '' : bi('Подзаголовок', `${path}.${i}.sub`) + bi('Метка (Diagnostics…)', `${path}.${i}.tag`) + bi('Цепляющая фраза', `${path}.${i}.hook`)}${bi('Описание', `${path}.${i}.lead`, 'textarea')}${bi('Длительность', `${path}.${i}.duration`)}${corp ? '' : bi('Формат', `${path}.${i}.format`)}
-      ${lines('Что входит', `${path}.${i}.features`)}
-      ${corp ? '' : bi('Результат (в «Подробнее»)', `${path}.${i}.result`, 'textarea') + '<p class="muted" style="margin-bottom:12px">Этапы программы (DECODE, STABILIZE…) редактируются во вкладке JSON: programs → items → stages.</p>'}
-      ${corp ? '' : field('Ссылка на онлайн-оплату (Stripe / Paysera / ЮKassa) — после заявки появится кнопка «Оплатить»', `${path}.${i}.payLink`, 'url')}
-    </details>`;
-    const blank = corp => ({ id: 'new-' + Date.now().toString(36), name: { ru: 'Новая услуга', en: 'New service' }, sub: { ru: '', en: '' }, hook: { ru: '', en: '' }, result: { ru: '', en: '' }, stages: [], tag: { ru: '', en: '' }, lead: { ru: '', en: '' }, duration: { ru: '', en: '' }, format: { ru: '', en: '' }, price: 0, priceFrom: corp, features: [], featured: false, payLink: '' });
+    const pCard = (it, i) => { const path = 'programs.items'; return `<details class="card-edit"><summary><span>${esc(it.name.ru)} <span class="muted" style="font:14px var(--sans)">· ${it.priceFrom ? 'от ' : ''}${esc(it.price)} €${it.flagship ? ' · флагман' : ''}${it.recommended ? ' · точка входа' : ''}</span></span></summary>
+      <div class="grid g4">${field('ID (латиницей)', `${path}.${i}.id`)}${field('Цена, €', `${path}.${i}.price`, 'number')}<label class="f"><span>«от» перед ценой</span><input type="checkbox" data-path="${path}.${i}.priceFrom"></label><label class="f"><span>Флагман / точка входа</span><span class="row"><input type="checkbox" data-path="${path}.${i}.flagship"> флагман <input type="checkbox" data-path="${path}.${i}.recommended"> вход</span></label></div>
+      ${bi('Название', `${path}.${i}.name`)}${bi('Подзаголовок', `${path}.${i}.sub`)}${bi('Метка', `${path}.${i}.tag`)}${bi('Цепляющая фраза', `${path}.${i}.hook`)}${bi('Коротко (для карточки)', `${path}.${i}.short`)}
+      ${bi('Длительность (карточка)', `${path}.${i}.duration`)}${bi('Формат (страница программы)', `${path}.${i}.format`)}
+      ${it.intro.map((p, j) => bi('Описание · абзац ' + (j + 1), `${path}.${i}.intro.${j}`, 'textarea')).join('')}
+      ${lines('Ситуации (если есть)', `${path}.${i}.situations`)}${lines('Что входит', `${path}.${i}.includes`)}${lines('Что вы получите', `${path}.${i}.outcomes`)}${bi('Итоговая фраза', `${path}.${i}.result`, 'textarea')}
+      ${field('Ссылка на онлайн-оплату (появится кнопка «Оплатить» после заявки)', `${path}.${i}.payLink`, 'url')}
+      <p class="muted">Этапы программы (DECODE, ANALYZE…) — во вкладке JSON: programs → items → stages.</p></details>`; };
+    const tCard = (it, i) => { const path = 'corporate.tiers'; return `<details class="card-edit"><summary><span>${esc(it.num)} ${esc(it.name.ru)} <span class="muted" style="font:14px var(--sans)">· ${it.price == null ? 'по запросу' : (it.priceFrom ? 'от ' : '') + esc(it.price) + ' €'}${it.featured ? ' · ★' : ''}</span></span></summary>
+      <div class="grid g4">${field('ID', `${path}.${i}.id`)}${field('Цена, € (пусто — по запросу)', `${path}.${i}.price`, 'number')}<label class="f"><span>«от» перед ценой</span><input type="checkbox" data-path="${path}.${i}.priceFrom"></label><label class="f"><span>Выделить</span><input type="checkbox" data-path="${path}.${i}.featured"></label></div>
+      ${bi('Пояснение к цене', `${path}.${i}.priceUnit`)}${bi('Название', `${path}.${i}.name`)}${bi('Подзаголовок', `${path}.${i}.sub`)}${bi('Коротко (карточка)', `${path}.${i}.short`, 'textarea')}${bi('Вопрос-заголовок', `${path}.${i}.hook`)}
+      ${it.intro.map((p, j) => bi('Описание · абзац ' + (j + 1), `${path}.${i}.intro.${j}`, 'textarea')).join('')}
+      ${bi('Заголовок формата', `${path}.${i}.signatureTitle`)}${lines('Что получает компания', `${path}.${i}.gets`)}${bi('Бизнес-ценность', `${path}.${i}.value`, 'textarea')}
+      <p class="muted">Шаги формата и параметры оценки — во вкладке JSON: corporate → tiers → steps / params.</p></details>`; };
     view.innerHTML = `
-      <div class="panel" style="margin-bottom:16px"><h3>Индивидуальные программы <button class="b sm gold" data-add="programs.items">+ Программа</button></h3>${bi('Заголовок', 'programs.title')}${bi('Подзаголовок', 'programs.subtitle', 'textarea')}</div>
-      ${C.programs.items.map((it, i) => card('programs.items', it, i, false)).join('')}
-      <div class="panel" style="margin-bottom:16px"><h3>С чего начать?</h3>${C.programs.start.items.map((x, i) => bi('Подсказка ' + (i + 1) + ' (' + esc(x.product) + ')', `programs.start.items.${i}.text`)).join('')}</div>
-      <div class="panel" style="margin:28px 0 16px"><h3>Корпоративные тарифы <button class="b sm gold" data-add="corporate.tiers">+ Тариф</button></h3>${bi('Заголовок', 'corporate.title')}${bi('Подзаголовок', 'corporate.subtitle', 'textarea')}</div>
-      ${C.corporate.tiers.map((it, i) => card('corporate.tiers', it, i, true)).join('')}
+      <div class="panel" style="margin-bottom:16px"><h3>Индивидуальные программы</h3>${bi('Заголовок страницы', 'individualPage.title')}${bi('Подзаголовок', 'individualPage.subtitle', 'textarea')}</div>
+      ${C.programs.items.map(pCard).join('')}
+      <div class="panel" style="margin-bottom:28px"><h3>С чего начать?</h3>${C.programs.start.items.map((x, i) => bi('Подсказка ' + (i + 1) + ' (' + esc(x.product) + ')', `programs.start.items.${i}.text`)).join('')}</div>
+      <div class="panel" style="margin-bottom:16px"><h3>Корпоративные решения</h3>${bi('Заголовок страницы', 'corporatePage.title', 'textarea')}${bi('Подзаголовок', 'corporatePage.subtitle', 'textarea')}${bi('Пояснение к ценам', 'corporatePage.priceNote', 'textarea')}</div>
+      ${C.corporate.tiers.map(tCard).join('')}
       <div class="panel"><h3>Дополнительные форматы <button class="b sm gold" id="addX">+ Формат</button></h3>
-        ${C.corporate.extras.map((x, i) => `<div class="grid g4" style="align-items:end">${field('Название RU', `corporate.extras.${i}.name.ru`)}${field('Название EN', `corporate.extras.${i}.name.en`)}${field('Цена, € (пусто — без цены)', `corporate.extras.${i}.price`, 'number')}<div class="row">${field('Ед. RU', `corporate.extras.${i}.unit.ru`)}${field('EN', `corporate.extras.${i}.unit.en`)}<button class="b sm danger" data-xdel="${i}">✕</button></div></div>`).join('')}
+        ${C.corporate.extras.map((x, i) => `<div class="grid g4" style="align-items:end">${field('Название RU', `corporate.extras.${i}.name.ru`)}${field('Название EN', `corporate.extras.${i}.name.en`)}${field('Цена «от», € (пусто — по запросу)', `corporate.extras.${i}.price`, 'number')}<div class="row">${field('Подпись RU', `corporate.extras.${i}.unit.ru`)}<button class="b sm danger" data-xdel="${i}">✕</button></div></div>`).join('')}
       </div>`;
     bind();
-    $$('[data-add]').forEach(b => b.onclick = () => { get(C, b.dataset.add).push(blank(b.dataset.add.startsWith('corp'))); markDirty(); render(); });
-    $$('[data-del]').forEach(b => b.onclick = e => { e.preventDefault(); const [p, i] = b.dataset.del.split('|'); if (confirm('Удалить?')) { get(C, p).splice(+i, 1); markDirty(); render(); } });
-    $('#addX').onclick = () => { C.corporate.extras.push({ name: { ru: '', en: '' }, price: null, unit: { ru: '', en: '' } }); markDirty(); render(); };
+    $('#addX').onclick = () => { C.corporate.extras.push({ name: { ru: '', en: '' }, price: null, unit: { ru: 'по запросу', en: 'on request' } }); markDirty(); render(); };
     $$('[data-xdel]').forEach(b => b.onclick = () => { C.corporate.extras.splice(+b.dataset.xdel, 1); markDirty(); render(); });
   };
 
   // ----- texts & SEO -----
   VIEWS.texts = () => {
     const P = (title, body) => `<div class="panel" style="margin-bottom:16px"><h3>${title}</h3>${body}</div>`;
+    const imgField = (label, path) => `<label class="f"><span>${label}</span><div class="row"><button class="b sm" data-upload="${path}">Загрузить</button><input data-path="${path}" placeholder="/uploads/…" style="flex:1"></div></label>`;
     view.innerHTML =
-      P('SEO', `${field('Title RU (до 70 символов)', 'seo.ru.title')}${field('Description RU (до 160)', 'seo.ru.description', 'textarea')}${field('Keywords RU', 'seo.ru.keywords')}${field('Title EN', 'seo.en.title')}${field('Description EN', 'seo.en.description', 'textarea')}${field('Keywords EN', 'seo.en.keywords')}`) +
-      P('Бренд, контакты и соцсети', `<div class="grid g3">${field('Имя (латиницей)', 'site.name')}${field('Слоган', 'site.tagline')}${field('Адрес сайта (для SEO)', 'site.url', 'url')}${field('E-mail', 'site.email', 'email')}${field('Телефон', 'site.phone')}</div>${bi('Город', 'site.city')}<h4>Соцсети — пустые ссылки на сайте не показываются</h4><div class="grid g3">${C.socials.map((s, i) => field(s.label, `socials.${i}.url`, 'url')).join('')}</div>`) +
-      P('01 · Первый экран', `${bi('Надзаголовок', 'hero.eyebrow')}${bi('Заголовок (*в звёздочках* — курсив)', 'hero.title')}${bi('Подзаголовок', 'hero.subtitle', 'textarea')}${bi('Кнопка 1', 'hero.cta1')}${bi('Кнопка 2', 'hero.cta2')}<h4>Цифры</h4>${C.stats.map((s, i) => `<div class="grid g3">${field('Значение', `stats.${i}.value`)}${field('Подпись RU', `stats.${i}.label.ru`)}${field('Подпись EN', `stats.${i}.label.en`)}</div>`).join('')}`) +
-      P('02 · Проблема', `${bi('Заголовок', 'problem.title', 'textarea')}${bi('Текст', 'problem.text', 'textarea')}${lines('Пункты', 'problem.points')}${bi('Вывод', 'problem.punchline')}`) +
-      P('03 · Авторская система', `${bi('Цитата над заголовком', 'system.kicker')}${bi('Описание', 'system.subtitle', 'textarea')}${bi('Девиз', 'system.motto')}${C.system.pillars.map((p, i) => bi(p.key + ' — название', `system.pillars.${i}.title`) + bi(p.key + ' — текст', `system.pillars.${i}.text`, 'textarea')).join('')}`) +
-      P('04 · Почему это влияет на бизнес', `${bi('Заголовок', 'business.title')}${bi('Текст', 'business.text', 'textarea')}${lines('Цепочка (4 шага)', 'business.chain')}${bi('Заголовок списка', 'business.costTitle')}${lines('Цена ошибки', 'business.costs')}${bi('Вывод', 'business.invest')}${lines('Тезисы-цитаты', 'business.theses')}`) +
-      P('05 · Для кого', `${bi('Заголовок', 'audience.title')}${bi('Текст', 'audience.text', 'textarea')}${lines('Аудитория', 'audience.primary')}${bi('Блок HR — заголовок', 'audience.hrTitle')}${bi('Блок HR — текст', 'audience.hrText', 'textarea')}`) +
-      P('06 · Метод', `${bi('Заголовок', 'methodology.title')}${bi('Текст', 'methodology.text', 'textarea')}${C.methodology.tools.map((x, i) => field('Инструмент ' + (i + 1) + ' — название', `methodology.tools.${i}.key`) + bi('Описание', `methodology.tools.${i}.text`)).join('')}<h4>Параметры диагностики</h4>${C.methodology.params.map((p, i) => `<div class="grid g3">${field('Параметр', `methodology.params.${i}.key`)}${field('RU', `methodology.params.${i}.label.ru`)}${field('EN', `methodology.params.${i}.label.en`)}</div>`).join('')}<p class="muted">Карта инструментов по программам — во вкладке JSON (methodology → map).</p>`) +
-      P('07 · Результаты', `${bi('Заголовок', 'results.title')}${bi('Вступление', 'results.intro', 'textarea')}${lines('Пункты', 'results.items')}${bi('Цель', 'results.goal', 'textarea')}`) +
-      P('Процесс', C.process.steps.map((s, i) => bi('Шаг ' + (i + 1), `process.steps.${i}.title`) + bi('Описание', `process.steps.${i}.text`)).join('')) +
-      P('Обо мне', `${bi('Роль', 'about.role', 'textarea')}${C.about.paragraphs.map((p, i) => bi('Абзац ' + (i + 1), `about.paragraphs.${i}`, 'textarea')).join('')}${bi('Заголовок опыта', 'about.experienceTitle')}<label class="f"><span>Компании (через запятую)</span><input id="companies" value="${esc((C.about.companies || []).join(', '))}"></label>${lines('Факты (чипсы)', 'about.facts')}${bi('Цитата', 'about.quote')}`) +
-      P('Финальный призыв', `${bi('Заголовок', 'cta.title', 'textarea')}${bi('Текст', 'cta.text')}${bi('Кнопка', 'cta.button')}`);
+      P('SEO', `${field('Title RU', 'seo.ru.title')}${field('Description RU', 'seo.ru.description', 'textarea')}${field('Keywords RU', 'seo.ru.keywords')}${field('Title EN', 'seo.en.title')}${field('Description EN', 'seo.en.description', 'textarea')}${field('Keywords EN', 'seo.en.keywords')}`) +
+      P('Бренд и контакты', `<div class="grid g3">${field('Имя (латиницей)', 'site.name')}${field('Имя (кириллицей)', 'site.nameRu')}${field('Направление', 'site.direction')}${field('Слоган', 'site.tagline')}${field('Адрес сайта', 'site.url', 'url')}${field('E-mail', 'site.email', 'email')}${field('Телефон', 'site.phone')}</div>${bi('Город', 'site.city')}<h4>Соцсети — пустые не показываются</h4><div class="grid g3">${C.socials.map((s, i) => field(s.label, `socials.${i}.url`, 'url')).join('')}</div>`) +
+      P('Фотографии для блоков (язык тела, взаимодействие, выступления, деловая среда)', `<p class="muted" style="margin-bottom:12px">Пока поле пустое, на сайте показывается графическая заглушка.</p>${imgField('Профессиональное взаимодействие (страница «Индивидуально»)', 'photos.interaction')}${imgField('Выступления (Медиа, главная)', 'photos.speaking')}${imgField('Деловая среда (Для компаний, главная)', 'photos.business')}`) +
+      P('Главная · первый экран', `${bi('Надзаголовок', 'hero.eyebrow')}${bi('Заголовок (*звёздочки* — курсив)', 'hero.title')}${bi('Позиционирование эксперта', 'hero.role', 'textarea')}${bi('Текст', 'hero.subtitle', 'textarea')}${bi('Кнопка 1', 'hero.cta1')}${bi('Кнопка 2', 'hero.cta2')}`) +
+      P('Главная · коротко об эксперте', `${bi('Заголовок', 'intro.title')}${bi('Текст', 'intro.text', 'textarea')}${bi('Цитата', 'intro.quote')}${C.intro.facts.map((f, i) => `<div class="grid g3">${field('Цифра', `intro.facts.${i}.value`)}${field('Подпись RU', `intro.facts.${i}.label.ru`)}${field('Подпись EN', `intro.facts.${i}.label.en`)}</div>`).join('')}`) +
+      P('Главная · проблема', `${bi('Заголовок', 'problem.title', 'textarea')}${bi('Текст', 'problem.text', 'textarea')}${lines('Пункты', 'problem.points')}${bi('Вывод', 'problem.punchline')}`) +
+      P('Система BODY · MEANING · STRATEGY', `${bi('Описание', 'system.subtitle', 'textarea')}${bi('Девиз', 'system.motto')}${C.system.pillars.map((p, i) => bi(p.key + ' — название', `system.pillars.${i}.title`) + bi(p.key + ' — текст', `system.pillars.${i}.text`, 'textarea')).join('')}`) +
+      P('Поведение → Восприятие → Решения → Результат', `${bi('Заголовок', 'business.title')}${C.business.chain.map((s, i) => bi('Шаг ' + (i + 1), `business.chain.${i}.key`) + bi('Пояснение', `business.chain.${i}.text`)).join('')}${bi('Профессиональный капитал — заголовок', 'business.capitalTitle')}${bi('Профессиональный капитал — текст', 'business.capitalText', 'textarea')}${lines('Тезис-цитата', 'business.theses')}`) +
+      P('Два направления', `${bi('Индивидуально — текст', 'directions.individual.text', 'textarea')}${bi('Для компаний — текст', 'directions.business.text', 'textarea')}`) +
+      P('Страница «Для компаний»', `${lines('Проблема (абзацы)', 'corporatePage.problem')}${lines('С чем работаем', 'corporatePage.work')}${bi('Этика', 'corporatePage.ethics', 'textarea')}${bi('Behavioral ROI — текст', 'corporatePage.roiText', 'textarea')}${lines('Поведенческие показатели', 'corporatePage.roi')}${bi('Примечание ROI', 'corporatePage.roiNote', 'textarea')}${lines('Для кого', 'corporatePage.audience')}${bi('Призыв', 'corporatePage.ctaText', 'textarea')}`) +
+      P('Страница «Индивидуально»', `${lines('Для кого', 'individualPage.audience')}${lines('Что изменится', 'individualPage.results')}`) +
+      P('Методология', `${bi('Описание', 'methodology.subtitle', 'textarea')}${C.methodology.tools.map((x, i) => field('Инструмент ' + (i + 1), `methodology.tools.${i}.key`) + bi('Описание', `methodology.tools.${i}.text`)).join('')}${lines('Принципы', 'methodology.principles')}`) +
+      P('Обо мне', `${bi('Роль', 'about.role', 'textarea')}${bi('Лид', 'about.lead')}${C.about.paragraphs.map((p, i) => bi('Абзац ' + (i + 1), `about.paragraphs.${i}`, 'textarea')).join('')}${C.about.approach.map((p, i) => bi('Подход · абзац ' + (i + 1), `about.approach.${i}`, 'textarea')).join('')}${bi('Опыт', 'about.experienceText', 'textarea')}${bi('Подпись к компаниям', 'about.companiesLabel')}<label class="f"><span>Компании-работодатели (через запятую)</span><input id="companies" value="${esc((C.about.companies || []).join(', '))}"></label>${bi('Цитата', 'about.quote')}`) +
+      P('Выступления', `${bi('Текст для организаторов', 'media.speaker.text', 'textarea')}${lines('Темы выступлений', 'media.speaker.topics')}${lines('Материалы для организаторов', 'media.speaker.kit')}`) +
+      P('Контакты', `${bi('Заголовок', 'contact.title')}${bi('Текст', 'contact.text', 'textarea')}`);
     bind();
     $('#companies').oninput = e => { C.about.companies = e.target.value.split(',').map(x => x.trim()).filter(Boolean); markDirty(); };
   };
 
+  // ----- cases -----
+  VIEWS.cases = () => {
+    C.cases.items = C.cases.items || [];
+    const F = [['context', 'Контекст'], ['request', 'Запрос'], ['initial', 'Исходная ситуация'], ['diagnostics', 'Диагностика'], ['work', 'Проведённая работа'], ['changes', 'Наблюдаемые изменения'], ['feedback', 'Обратная связь клиента']];
+    view.innerHTML = `<div class="panel" style="margin-bottom:16px"><p class="muted">Публикуйте только реальные кейсы с согласия клиента, без конфиденциальных данных и выдуманных цифр. Пока кейсов нет, на сайте показывается пояснение «Раздел готовится».</p>
+      <div class="row" style="margin-top:12px"><button class="b gold" id="addCase">+ Добавить кейс</button></div></div>
+      ${C.cases.items.map((cs, i) => `<details class="card-edit" open><summary><span>${esc((cs.title || {}).ru || 'Новый кейс')}</span><button class="b sm danger" data-cdel="${i}">Удалить</button></summary>
+        <label class="f"><span>Тип</span><select data-path="cases.items.${i}.type"><option value="individual">Индивидуальный</option><option value="corporate">Корпоративный</option></select></label>
+        ${bi('Заголовок', `cases.items.${i}.title`)}${F.map(([k, l]) => bi(l, `cases.items.${i}.${k}`, 'textarea')).join('')}</details>`).join('')}`;
+    bind();
+    $('#addCase').onclick = () => { const blank = { type: 'individual', title: { ru: '', en: '' } }; F.forEach(([k]) => blank[k] = { ru: '', en: '' }); C.cases.items.unshift(blank); markDirty(); render(); };
+    $$('[data-cdel]').forEach(b => b.onclick = e => { e.preventDefault(); if (confirm('Удалить кейс?')) { C.cases.items.splice(+b.dataset.cdel, 1); markDirty(); render(); } });
+  };
+
   // ----- FAQ & testimonials -----
   VIEWS.faq = () => {
-    C.testimonials = C.testimonials || [];
-    view.innerHTML = `<div class="panel" style="margin-bottom:16px"><h3>FAQ <button class="b sm gold" id="addQ">+ Вопрос</button></h3><p class="muted" style="margin-bottom:12px">Вопросы попадают в разметку FAQPage — Google может показывать их прямо в поиске.</p>
-      ${C.faq.map((f, i) => `<div class="card-edit">${bi('Вопрос', `faq.${i}.q`)}${bi('Ответ', `faq.${i}.a`, 'textarea')}<button class="b sm danger" data-qdel="${i}">Удалить</button></div>`).join('')}</div>
-      <div class="panel"><h3>Отзывы <button class="b sm gold" id="addT">+ Отзыв</button></h3><p class="muted" style="margin-bottom:12px">Раздел появится на сайте, когда будет хотя бы один отзыв. Публикуйте только реальные отзывы с согласия клиента.</p>
-      ${C.testimonials.map((t, i) => `<div class="card-edit">${bi('Имя', `testimonials.${i}.name`)}${bi('Должность / компания', `testimonials.${i}.role`)}${bi('Текст', `testimonials.${i}.text`, 'textarea')}<button class="b sm danger" data-tdel="${i}">Удалить</button></div>`).join('')}</div>`;
+    view.innerHTML = `<div class="panel"><h3>FAQ <button class="b sm gold" id="addQ">+ Вопрос</button></h3><p class="muted" style="margin-bottom:12px">Вопросы попадают в разметку FAQPage для поисковиков.</p>
+      ${C.faq.map((f, i) => `<div class="card-edit">${bi('Вопрос', `faq.${i}.q`)}${bi('Ответ', `faq.${i}.a`, 'textarea')}<button class="b sm danger" data-qdel="${i}">Удалить</button></div>`).join('')}</div>`;
     bind();
     $('#addQ').onclick = () => { C.faq.push({ q: { ru: '', en: '' }, a: { ru: '', en: '' } }); markDirty(); render(); };
-    $('#addT').onclick = () => { C.testimonials.push({ name: { ru: '', en: '' }, role: { ru: '', en: '' }, text: { ru: '', en: '' } }); markDirty(); render(); };
     $$('[data-qdel]').forEach(b => b.onclick = () => { C.faq.splice(+b.dataset.qdel, 1); markDirty(); render(); });
-    $$('[data-tdel]').forEach(b => b.onclick = () => { C.testimonials.splice(+b.dataset.tdel, 1); markDirty(); render(); });
   };
 
   // ----- bot -----
   VIEWS.bot = () => {
     view.innerHTML = `<div class="grid g2"><div class="panel"><h3>Настройки</h3>
-      <p class="row" style="margin-bottom:14px"><span class="chip ${status.ai ? 'ok' : 'no'}">${status.ai ? '● ' + esc(status.ai) : '○ Скриптовый режим — добавьте ANTHROPIC_API_KEY или OPENAI_API_KEY'}</span></p>
-      ${bi('Имя консультанта', 'bot.name')}${bi('Приветствие', 'bot.greeting', 'textarea')}${lines('Быстрые кнопки', 'bot.quick')}
-      <p class="muted">Бот отвечает на основе контента сайта: программ, цен, FAQ и текстов «Обо мне». Меняете цены здесь — бот сразу знает новые. Готовые записи приходят в Telegram-группу вместе с диалогом и резюме.</p></div>
+      <p class="row" style="margin-bottom:14px"><span class="chip ${status.ai ? 'ok' : 'no'}">${status.ai ? '● ' + esc(status.ai) : '○ ИИ не подключён: работает сценарный режим. Добавьте ANTHROPIC_API_KEY или OPENAI_API_KEY в .env'}</span></p>
+      ${bi('Имя помощника', 'bot.name')}${bi('Пояснение (показывается в шапке чата)', 'bot.note', 'textarea')}${bi('Приветствие', 'bot.greeting', 'textarea')}${lines('Быстрые кнопки', 'bot.quick')}
+      <p class="muted">BIS Assistant помогает выбрать программу и передать запрос. Цены и программы берёт только из контента сайта. Не проводит диагностику, не раскрывает методологию, не даёт гарантий и не выдаёт себя за Татьяну. Запросы приходят в Telegram-группу с диалогом и резюме.</p></div>
       <div class="panel"><h3>Тест диалога</h3><div id="tlog" style="height:380px;overflow:auto;display:flex;flex-direction:column;gap:8px;margin-bottom:10px"></div>
       <form id="tf" class="row"><input name="m" placeholder="Напишите как клиент…" style="flex:1"><button class="b primary">→</button></form><p class="muted" style="margin-top:8px;font-size:12px">Тест работает с сохранённой версией контента. Если дойти до записи — придёт настоящая заявка.</p></div></div>`;
     bind();

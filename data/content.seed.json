@@ -1,1377 +1,629 @@
 {
   "site": {
-    "name": "Tatyana Kiriyanova",
+    "name": "Tatiana Kiriyanova",
+    "nameRu": "Татьяна Кирьянова",
     "brand": "Behavioral Intelligence System",
+    "direction": "Executive Presence & Behavioral Consulting",
     "tagline": "Behavior. Perception. Performance.",
-    "url": "https://tatyanakiriyanova.com",
+    "url": "https://tatianakiriyanova.com",
     "email": "",
     "phone": "",
-    "telegramUser": "",
-    "city": {
-      "ru": "Вильнюс · онлайн по всему миру",
-      "en": "Vilnius · online worldwide"
-    },
+    "city": { "ru": "Вильнюс · онлайн по всему миру", "en": "Vilnius · online worldwide" },
     "currency": "EUR",
     "currencySymbol": "€"
   },
   "seo": {
     "ru": {
-      "title": "Татьяна Кирьянова — Executive Presence и невербальная стратегия для руководителей и переговорщиков",
-      "description": "Behavioral Intelligence System: управление восприятием в переговорах и ситуациях высокой ставки. Аудит BODY SCAN, программы для руководителей и Behavioral Audit для переговорных команд. Онлайн и в Вильнюсе.",
-      "keywords": "executive presence, невербальная коммуникация для руководителей, язык тела в переговорах, управление восприятием, behavioral intelligence, аудит невербального поведения, подготовка к переговорам, кинетика, консультант по невербальной коммуникации Вильнюс"
+      "title": "Татьяна Кирьянова — Executive Presence & Behavioral Consulting | Behavioral Intelligence System",
+      "description": "Эксперт по невербальной коммуникации и управлению восприятием. Индивидуальные программы для руководителей и экспертов, корпоративный поведенческий консалтинг для команд продаж и переговоров. Вильнюс и онлайн.",
+      "keywords": "executive presence, невербальная коммуникация, управление восприятием, поведенческий консалтинг, аудит поведения команды, тренинг переговоров на реальных кейсах, подготовка к переговорам, консалтинг руководителей, кинетика, Вильнюс"
     },
     "en": {
-      "title": "Tatyana Kiriyanova — Executive Presence & Nonverbal Strategy for Leaders and Negotiators",
-      "description": "Behavioral Intelligence System: managing how you are perceived in negotiations and high-stakes situations. BODY SCAN audit, executive programs and Behavioral Audit for negotiation teams. Online and in Vilnius.",
-      "keywords": "executive presence coaching, nonverbal communication for executives, negotiation body language, perception management, behavioral intelligence, nonverbal behavior audit, high-stakes meeting preparation, kinesics, body language consultant Vilnius"
+      "title": "Tatiana Kiriyanova — Executive Presence & Behavioral Consulting | Behavioral Intelligence System",
+      "description": "Nonverbal communication and perception management expert. Individual programs for executives and experts, corporate behavioral consulting for sales and negotiation teams. Vilnius and online.",
+      "keywords": "executive presence coaching, nonverbal communication, perception management, behavioral consulting, sales team behavior audit, case-based negotiation training, high-stakes meeting preparation, executive advisory, Vilnius"
     }
   },
   "socials": [
-    {
-      "id": "telegram",
-      "label": "Telegram",
-      "url": "https://t.me/SuccessCodesKinetics"
-    },
-    {
-      "id": "instagram",
-      "label": "Instagram",
-      "url": ""
-    },
-    {
-      "id": "linkedin",
-      "label": "LinkedIn",
-      "url": ""
-    },
-    {
-      "id": "facebook",
-      "label": "Facebook",
-      "url": ""
-    },
-    {
-      "id": "youtube",
-      "label": "YouTube",
-      "url": ""
-    },
-    {
-      "id": "vk",
-      "label": "VK",
-      "url": ""
-    }
+    { "id": "telegram", "label": "Telegram", "url": "https://t.me/SuccessCodesKinetics" },
+    { "id": "instagram", "label": "Instagram", "url": "" },
+    { "id": "linkedin", "label": "LinkedIn", "url": "" },
+    { "id": "facebook", "label": "Facebook", "url": "" },
+    { "id": "youtube", "label": "YouTube", "url": "" },
+    { "id": "vk", "label": "VK", "url": "" }
   ],
+  "photos": { "interaction": "", "speaking": "", "business": "" },
   "hero": {
-    "eyebrow": {
-      "ru": "Behavioral Intelligence System",
-      "en": "Behavioral Intelligence System"
-    },
-    "title": {
-      "ru": "Не позволяйте случайному впечатлению *стоить вам возможностей*",
-      "en": "Don't let an accidental impression *cost you opportunities*"
-    },
-    "subtitle": {
-      "ru": "Ваш профессиональный уровень, опыт и амбиции должны быть видны окружающим — на переговорах, деловых встречах и публичных выступлениях, везде, где важно доверие к вам и вашей позиции. Я помогаю управлять невербальным поведением, чтобы ваше присутствие усиливало ваши слова, компетенции и авторитет.",
-      "en": "Your professional level, experience and ambition should be visible to others — in negotiations, business meetings and on stage, wherever trust in you and your position matters. I help you manage nonverbal behaviour so your presence reinforces your words, expertise and authority."
-    },
-    "cta1": {
-      "ru": "Выбрать свою программу",
-      "en": "Choose your program"
-    },
-    "cta2": {
-      "ru": "Бесплатная консультация",
-      "en": "Free consultation"
-    }
+    "eyebrow": { "ru": "Executive Presence & Behavioral Consulting", "en": "Executive Presence & Behavioral Consulting" },
+    "title": { "ru": "Не позволяйте случайному впечатлению *стоить вам возможностей*", "en": "Don't let an accidental impression *cost you opportunities*" },
+    "role": { "ru": "Татьяна Кирьянова — эксперт по невербальной коммуникации и управлению восприятием, автор Behavioral Intelligence System", "en": "Tatiana Kiriyanova — expert in nonverbal communication and perception management, author of the Behavioral Intelligence System" },
+    "subtitle": { "ru": "Помогаю предпринимателям, руководителям и экспертам управлять своим поведением, чтобы их присутствие усиливало профессиональный авторитет, убедительность и влияние.", "en": "I help entrepreneurs, executives and experts manage their behaviour so that their presence reinforces professional authority, persuasiveness and influence." },
+    "cta1": { "ru": "Индивидуальные программы", "en": "Individual programs" },
+    "cta2": { "ru": "Решения для бизнеса", "en": "Business solutions" }
   },
-  "stats": [
-    {
-      "value": "15+",
-      "label": {
-        "ru": "лет в международном корпоративном бизнесе и переговорах",
-        "en": "years in international corporate business and negotiations"
-      }
-    },
-    {
-      "value": "7",
-      "label": {
-        "ru": "параметров диагностики восприятия",
-        "en": "perception diagnostic parameters"
-      }
-    },
-    {
-      "value": "6",
-      "label": {
-        "ru": "авторских инструментов системы",
-        "en": "proprietary system tools"
-      }
-    },
-    {
-      "value": "RU · EN",
-      "label": {
-        "ru": "работа на двух языках, онлайн и офлайн",
-        "en": "two working languages, online & offline"
-      }
-    }
-  ],
+  "intro": {
+    "title": { "ru": "Кто стоит за системой", "en": "Who is behind the system" },
+    "text": { "ru": "Более 15 лет я работала в международной корпоративной среде — закупки, управление поставщиками, проекты и переговоры. Сегодня я соединяю этот опыт с профессиональной подготовкой в кинетике и авторской системой работы с поведением.", "en": "For more than 15 years I worked in international corporations — procurement, supplier management, projects and negotiations. Today I combine that experience with professional training in kinesics and my own system for working with behaviour." },
+    "quote": { "ru": "Я не меняю вашу личность. Я помогаю вам раскрыть возможности вашего поведения.", "en": "I don't change your personality. I help you unlock what your behaviour is capable of." },
+    "facts": [
+      { "value": "15+", "label": { "ru": "лет в международном корпоративном бизнесе", "en": "years in international corporate business" } },
+      { "value": "BIS", "label": { "ru": "авторская система работы с поведением", "en": "proprietary behavioural system" } },
+      { "value": "RU · EN", "label": { "ru": "индивидуально и для команд, онлайн и офлайн", "en": "individuals and teams, online and offline" } }
+    ]
+  },
   "problem": {
-    "title": {
-      "ru": "Сколько возможностей вы уже потеряли не из-за недостатка компетенций, а из-за впечатления, которое произвели?",
-      "en": "How many opportunities have you already lost — not for lack of competence, but because of the impression you made?"
-    },
-    "text": {
-      "ru": "Вы можете быть блестящим специалистом, опытным руководителем или успешным предпринимателем. Но всегда ли окружающие воспринимают вас именно так?",
-      "en": "You may be a brilliant specialist, an experienced leader or a successful entrepreneur. But do others always perceive you that way?"
-    },
+    "title": { "ru": "Быть профессионалом и восприниматься как профессионал — не одно и то же", "en": "Being a professional and being perceived as one are not the same thing" },
+    "text": { "ru": "Вы можете обладать сильной экспертизой и впечатляющими результатами. Но на переговорах, встречах и выступлениях мнение о вас формируется не только из слов — а из того, как вы держитесь, смотрите, двигаетесь и реагируете на происходящее.", "en": "You may have strong expertise and impressive results. But in negotiations, meetings and on stage, people form their opinion not only from your words — but from how you hold yourself, look, move and react." },
     "points": [
-      {
-        "ru": "Ваши аргументы сильны, но в решающий момент им не хватает убедительности",
-        "en": "Your arguments are strong, but at the decisive moment they lack conviction"
-      },
-      {
-        "ru": "Ваш опыт заслуживает уважения, но ваш авторитет ставят под сомнение",
-        "en": "Your experience deserves respect, yet your authority gets questioned"
-      },
-      {
-        "ru": "Вы готовы к большему, но окружающие не видят в вас лидера",
-        "en": "You are ready for more, but others don't see a leader in you"
-      },
-      {
-        "ru": "Вы хотите транслировать уверенность, а ваше тело выдаёт напряжение",
-        "en": "You want to project confidence, but your body gives away tension"
-      },
-      {
-        "ru": "Вы знаете цену своему профессионализму, но не всегда можете донести её до других",
-        "en": "You know the value of your professionalism, but can't always convey it to others"
-      }
+      { "ru": "Аргументы сильны, но в решающий момент им не хватает убедительности", "en": "Strong arguments that lack conviction at the decisive moment" },
+      { "ru": "Опыт заслуживает уважения, но авторитет ставят под сомнение", "en": "Experience that deserves respect, yet authority gets questioned" },
+      { "ru": "Вы хотите транслировать уверенность, а тело выдаёт напряжение", "en": "You want to project confidence, but your body gives away tension" }
     ],
-    "punchline": {
-      "ru": "Быть профессионалом и восприниматься как профессионал — не одно и то же.",
-      "en": "Being a professional and being perceived as one are not the same thing."
-    }
+    "punchline": { "ru": "Если вы не управляете впечатлением, которое производите, за вас это делает случайность.", "en": "If you don't manage the impression you make, chance does it for you." }
   },
   "system": {
-    "kicker": {
-      "ru": "Если вы не управляете впечатлением, которое производите, за вас это делает случайность.",
-      "en": "If you don't manage the impression you make, chance does it for you."
-    },
-    "title": {
-      "ru": "Behavioral Intelligence System",
-      "en": "Behavioral Intelligence System"
-    },
-    "subtitle": {
-      "ru": "Авторская система управления восприятием через невербальное поведение. Я не обучаю набору правильных жестов и красивых поз. Мы исследуем, как вы ведёте себя в реальных ситуациях, что происходит с вашим телом под нагрузкой и какие сигналы вы передаёте, — и выстраиваем индивидуальную поведенческую стратегию под ваш уровень, задачи и амбиции.",
-      "en": "A proprietary system for managing perception through nonverbal behaviour. I don't teach a set of correct gestures and nice poses. We explore how you behave in real situations, what happens to your body under pressure and what signals you send — and build an individual behavioural strategy for your level, goals and ambitions."
-    },
-    "motto": {
-      "ru": "Не менять вашу личность. Усиливать ваше присутствие.",
-      "en": "Not changing your personality. Amplifying your presence."
-    },
+    "title": { "ru": "Behavioral Intelligence System", "en": "Behavioral Intelligence System" },
+    "subtitle": { "ru": "Авторская система управления восприятием через невербальное поведение. Не набор правильных жестов и красивых поз, а индивидуальная поведенческая стратегия под ваш уровень, задачи и амбиции.", "en": "A proprietary system for managing perception through nonverbal behaviour. Not a set of correct gestures and nice poses, but an individual behavioural strategy for your level, goals and ambitions." },
+    "motto": { "ru": "Не менять вашу личность. Усиливать ваше присутствие.", "en": "Not changing your personality. Amplifying your presence." },
     "pillars": [
-      {
-        "key": "BODY",
-        "title": {
-          "ru": "Тело",
-          "en": "Body"
-        },
-        "text": {
-          "ru": "Понимание собственного языка тела. Работа с движениями, жестами, позами, взглядом, пластикой и телесными реакциями. Способность чувствовать себя и свободно управлять своим поведением.",
-          "en": "Understanding your own body language: movement, gesture, posture, gaze and bodily reactions. The ability to sense yourself and steer your behaviour freely."
-        }
-      },
-      {
-        "key": "MEANING",
-        "title": {
-          "ru": "Смыслы",
-          "en": "Meaning"
-        },
-        "text": {
-          "ru": "Как невербальные сигналы влияют на восприятие. Наблюдение за поведением собеседника, распознавание реакций и понимание контекста взаимодействия.",
-          "en": "How nonverbal signals shape perception. Observing the other person, recognising reactions and reading the context of the interaction."
-        }
-      },
-      {
-        "key": "STRATEGY",
-        "title": {
-          "ru": "Стратегия",
-          "en": "Strategy"
-        },
-        "text": {
-          "ru": "Выбор невербальных решений под конкретную задачу: переговоры, деловая встреча, выступление, сложная коммуникация. Нет одной правильной модели — есть инструменты, которые нужно уметь выбирать.",
-          "en": "Choosing nonverbal moves for a specific goal: negotiation, meeting, keynote, difficult conversation. There is no single right model — there are tools you learn to choose."
-        }
-      }
+      { "key": "BODY", "title": { "ru": "Тело", "en": "Body" }, "text": { "ru": "Понимание собственного языка тела: движения, жесты, поза, взгляд, пластика и телесные реакции. Способность чувствовать себя и свободно управлять своим поведением.", "en": "Understanding your own body language: movement, gesture, posture, gaze and bodily reactions. The ability to sense yourself and steer your behaviour freely." } },
+      { "key": "MEANING", "title": { "ru": "Смыслы", "en": "Meaning" }, "text": { "ru": "Как невербальные сигналы влияют на восприятие. Наблюдение за собеседником, распознавание реакций и понимание контекста взаимодействия.", "en": "How nonverbal signals shape perception. Observing the counterpart, recognising reactions and reading the context." } },
+      { "key": "STRATEGY", "title": { "ru": "Стратегия", "en": "Strategy" }, "text": { "ru": "Выбор невербальных решений под конкретную задачу: переговоры, деловая встреча, выступление, сложная коммуникация.", "en": "Choosing nonverbal moves for a specific goal: negotiation, meeting, keynote, difficult conversation." } }
     ]
   },
   "business": {
-    "title": {
-      "ru": "Почему это влияет на бизнес",
-      "en": "Why this affects your business"
-    },
-    "text": {
-      "ru": "Это не про то, чтобы «красиво сидеть». Это про то, чтобы не терять влияние, доверие и деньги из-за собственного поведения.",
-      "en": "This isn't about sitting nicely. It's about not losing influence, trust and money because of your own behaviour."
-    },
+    "title": { "ru": "Почему это влияет на результат", "en": "Why this affects results" },
     "chain": [
-      {
-        "ru": "Поведение",
-        "en": "Behaviour"
-      },
-      {
-        "ru": "Восприятие",
-        "en": "Perception"
-      },
-      {
-        "ru": "Решения других людей",
-        "en": "Other people's decisions"
-      },
-      {
-        "ru": "Результат бизнеса",
-        "en": "Business result"
-      }
+      { "key": { "ru": "Поведение", "en": "Behaviour" }, "text": { "ru": "как вы входите в контакт, держитесь и реагируете", "en": "how you make contact, hold yourself and react" } },
+      { "key": { "ru": "Восприятие", "en": "Perception" }, "text": { "ru": "какое впечатление складывается у собеседника", "en": "what impression your counterpart forms" } },
+      { "key": { "ru": "Решения", "en": "Decisions" }, "text": { "ru": "доверие, согласие, готовность к следующему шагу", "en": "trust, agreement, readiness for the next step" } },
+      { "key": { "ru": "Результат", "en": "Result" }, "text": { "ru": "переговоры, сделки, авторитет, карьера", "en": "negotiations, deals, authority, career" } }
     ],
-    "costTitle": {
-      "ru": "Сколько стоит бизнесу одна ошибка в восприятии?",
-      "en": "What does one perception mistake cost a business?"
-    },
-    "costs": [
-      {
-        "ru": "Сорванные переговоры",
-        "en": "Failed negotiations"
-      },
-      {
-        "ru": "Потерянный контракт",
-        "en": "A lost contract"
-      },
-      {
-        "ru": "Недоверие инвестора",
-        "en": "An investor who doesn't trust you"
-      },
-      {
-        "ru": "Слабая позиция руководителя",
-        "en": "A leader in a weak position"
-      },
-      {
-        "ru": "Неудачная презентация",
-        "en": "A presentation that falls flat"
-      },
-      {
-        "ru": "Неправильное первое впечатление",
-        "en": "The wrong first impression"
-      },
-      {
-        "ru": "Сотрудник, которого не воспринимают на уровне его должности",
-        "en": "An employee not perceived at the level of their role"
-      },
-      {
-        "ru": "Переговорщик, который бессознательно отдаёт позицию",
-        "en": "A negotiator who unconsciously gives ground"
-      }
-    ],
-    "invest": {
-      "ru": "Инвестируйте не в «язык тела», а в фактор, который влияет на результат переговоров.",
-      "en": "Invest not in \"body language\", but in a factor that shapes negotiation outcomes."
-    },
+    "capitalTitle": { "ru": "Ваше присутствие — часть вашего профессионального капитала", "en": "Your presence is part of your professional capital" },
+    "capitalText": { "ru": "Как опыт, репутация и экспертиза, профессиональное присутствие можно осознанно развивать. Тогда ваше поведение перестаёт быть случайной реакцией на обстоятельства и становится инструментом профессионального влияния.", "en": "Like experience, reputation and expertise, professional presence can be developed deliberately. Then your behaviour stops being a random reaction to circumstances and becomes an instrument of professional influence." },
     "theses": [
-      {
-        "ru": "Люди могут не знать языка тела. Но они всё равно на него реагируют.",
-        "en": "People may not know body language. But they still react to it."
-      },
-      {
-        "ru": "Ваш собеседник может не знать, почему он вам не доверяет. Но это не значит, что он вам доверяет.",
-        "en": "Your counterpart may not know why they don't trust you. That doesn't mean they do."
-      }
+      { "ru": "Люди могут не знать языка тела. Но они всё равно на него реагируют.", "en": "People may not know body language. But they still react to it." }
     ]
   },
-  "audience": {
-    "title": {
-      "ru": "Для кого",
-      "en": "Who it's for"
+  "directions": {
+    "title": { "ru": "Два направления работы", "en": "Two ways to work together" },
+    "individual": {
+      "title": { "ru": "Индивидуально", "en": "Individually" },
+      "text": { "ru": "Для предпринимателей, руководителей, экспертов и публичных профессионалов: диагностика, новый поведенческий код, подготовка к ситуациям высокой ставки и долгосрочный консалтинг.", "en": "For entrepreneurs, executives, experts and public professionals: diagnostics, a new behavioural code, preparation for high-stakes situations and long-term advisory." },
+      "cta": { "ru": "Индивидуальные программы", "en": "Individual programs" }
     },
-    "text": {
-      "ru": "Для тех, кому недостаточно быть компетентным: важно, чтобы компетентность, позиция и профессиональный уровень были правильно представлены в общении — там, где на кону деньги, влияние и решения.",
-      "en": "For those for whom competence is not enough: your expertise, position and level must come across correctly — where money, influence and decisions are at stake."
-    },
-    "primary": [
-      {
-        "ru": "Собственники бизнеса и предприниматели",
-        "en": "Business owners and entrepreneurs"
-      },
-      {
-        "ru": "CEO, C-level и руководители",
-        "en": "CEOs, C-level and senior managers"
-      },
-      {
-        "ru": "Коммерческие директора и руководители продаж",
-        "en": "Commercial directors and heads of sales"
-      },
-      {
-        "ru": "Переговорщики и закупщики",
-        "en": "Negotiators and procurement leaders"
-      },
-      {
-        "ru": "Эксперты, консультанты и публичные профессионалы",
-        "en": "Experts, consultants and public professionals"
-      }
-    ],
-    "hrTitle": {
-      "ru": "Для HR и L&D",
-      "en": "For HR and L&D"
-    },
-    "hrText": {
-      "ru": "Новая услуга, которую можно принести CEO: диагностика и развитие поведенческой эффективности руководителей и переговорных команд — с понятными критериями и отчётом.",
-      "en": "A new service you can bring to your CEO: diagnostics and development of the behavioural effectiveness of leaders and negotiation teams — with clear criteria and reporting."
+    "business": {
+      "title": { "ru": "Для компаний", "en": "For companies" },
+      "text": { "ru": "Для собственников, CEO, отделов продаж и переговорных команд: аудит поведения команды, тренинги на реальных кейсах, симуляция важных встреч и консалтинг руководителей.", "en": "For owners, CEOs, sales and negotiation teams: team behaviour audit, case-based training, simulation of key meetings and executive advisory." },
+      "cta": { "ru": "Решения для бизнеса", "en": "Business solutions" }
     }
   },
-  "methodology": {
-    "title": {
-      "ru": "Как работает метод",
-      "en": "How the method works"
-    },
-    "text": {
-      "ru": "Шесть авторских инструментов связывают все программы в одну систему: от диагностики до самостоятельного управления поведением.",
-      "en": "Six proprietary tools connect every program into one system — from diagnostics to independent control of your behaviour."
-    },
-    "tools": [
-      {
-        "key": "Perception Gap",
-        "text": {
-          "ru": "Сравнение впечатления, которое вы хотите производить, с тем, что на самом деле видят окружающие.",
-          "en": "Comparing the impression you want to make with what others actually see."
-        }
-      },
-      {
-        "key": "State Management",
-        "text": {
-          "ru": "Дыхание, телесная устойчивость и управляемость поведения под нагрузкой и волнением.",
-          "en": "Breathing, physical stability and control of behaviour under pressure and stress."
-        }
-      },
-      {
-        "key": "Behavioral Gradients",
-        "text": {
-          "ru": "Настройка интенсивности: уверенность без давления, авторитет без доминирования, активность без суетливости.",
-          "en": "Tuning intensity: confidence without pressure, authority without dominance, energy without fuss."
-        }
-      },
-      {
-        "key": "Interaction Awareness",
-        "text": {
-          "ru": "Взгляд, дистанция, пространство, наблюдение за собеседником и ритм взаимодействия.",
-          "en": "Gaze, distance, space, observing the counterpart and the rhythm of interaction."
-        }
-      },
-      {
-        "key": "Behavioral Switch",
-        "text": {
-          "ru": "Осознанное переключение моделей поведения под задачу и в неожиданных ситуациях.",
-          "en": "Consciously switching behaviour models for the task and in unexpected situations."
-        }
-      },
-      {
-        "key": "Behavioral Diary",
-        "text": {
-          "ru": "Дневник поведенческих переключений: наблюдение за собой в реальной работе и закрепление навыка.",
-          "en": "A diary of behavioural switches: observing yourself at work and locking in the skill."
-        }
-      }
+  "individualPage": {
+    "title": { "ru": "Индивидуальные программы", "en": "Individual programs" },
+    "subtitle": { "ru": "Четыре формата — от диагностики до трёхмесячного консалтинга. Все программы проходят индивидуально, онлайн или офлайн.", "en": "Four formats — from diagnostics to three months of advisory. All programs are 1:1, online or in person." },
+    "audienceTitle": { "ru": "Для кого", "en": "Who it's for" },
+    "audience": [
+      { "ru": "Собственники бизнеса и предприниматели", "en": "Business owners and entrepreneurs" },
+      { "ru": "Руководители и топ-менеджеры", "en": "Executives and senior managers" },
+      { "ru": "Эксперты и консультанты", "en": "Experts and consultants" },
+      { "ru": "Публичные профессионалы и лидеры команд", "en": "Public professionals and team leaders" }
     ],
-    "paramsTitle": {
-      "ru": "7 параметров диагностики — ваш Behavioral Profile",
-      "en": "7 diagnostic parameters — your Behavioral Profile"
-    },
-    "params": [
-      {
-        "key": "Trust",
-        "label": {
-          "ru": "доверие",
-          "en": "trust"
-        }
-      },
-      {
-        "key": "Confidence",
-        "label": {
-          "ru": "уверенность",
-          "en": "confidence"
-        }
-      },
-      {
-        "key": "Authority",
-        "label": {
-          "ru": "профессиональный авторитет",
-          "en": "professional authority"
-        }
-      },
-      {
-        "key": "Space Control",
-        "label": {
-          "ru": "управление пространством",
-          "en": "space control"
-        }
-      },
-      {
-        "key": "Naturalness",
-        "label": {
-          "ru": "естественность",
-          "en": "naturalness"
-        }
-      },
-      {
-        "key": "Energy",
-        "label": {
-          "ru": "энергетика поведения",
-          "en": "behavioural energy"
-        }
-      },
-      {
-        "key": "Congruence",
-        "label": {
-          "ru": "согласованность сигналов",
-          "en": "signal congruence"
-        }
-      }
-    ],
-    "mapTitle": {
-      "ru": "Карта инструментов по программам",
-      "en": "Tool map across programs"
-    },
-    "map": [
-      {
-        "tool": "Perception Gap",
-        "cells": [
-          "main",
-          "yes",
-          "yes",
-          "yes"
-        ]
-      },
-      {
-        "tool": "State Management",
-        "cells": [
-          "no",
-          "main",
-          "yes",
-          "yes"
-        ]
-      },
-      {
-        "tool": "Behavioral Gradients",
-        "cells": [
-          "yes",
-          "main",
-          "yes",
-          "yes"
-        ]
-      },
-      {
-        "tool": "Interaction Awareness",
-        "cells": [
-          "yes",
-          "main",
-          "yes",
-          "yes"
-        ]
-      },
-      {
-        "tool": "Behavioral Switch",
-        "cells": [
-          "no",
-          "main",
-          "main",
-          "yes"
-        ]
-      },
-      {
-        "tool": "Behavioral Diary",
-        "cells": [
-          "no",
-          "main",
-          "task",
-          "main"
-        ]
-      }
+    "resultsTitle": { "ru": "Что изменится в вашей коммуникации", "en": "What changes in your communication" },
+    "results": [
+      { "ru": "Профессиональное впечатление, соответствующее вашему уровню и амбициям", "en": "A professional impression that matches your level and ambition" },
+      { "ru": "Увереннее занимаете пространство и привлекаете внимание", "en": "You take up space and attract attention with more confidence" },
+      { "ru": "Управляете собственными невербальными реакциями", "en": "You manage your own nonverbal reactions" },
+      { "ru": "Замечаете изменения в поведении собеседника", "en": "You notice changes in your counterpart's behaviour" },
+      { "ru": "Конструктивно реагируете на давление и сложные ситуации", "en": "You respond constructively to pressure and difficult situations" },
+      { "ru": "Чувствуете себя естественно, не играя чужую роль", "en": "You feel natural, without playing someone else's role" }
     ]
-  },
-  "results": {
-    "title": {
-      "ru": "Что изменится в вашей коммуникации",
-      "en": "What changes in your communication"
-    },
-    "intro": {
-      "ru": "Вы перестанете действовать исключительно на автомате и начнёте лучше понимать, что происходит в процессе взаимодействия.",
-      "en": "You stop acting purely on autopilot and start understanding what is happening in the interaction."
-    },
-    "items": [
-      {
-        "ru": "Профессиональное впечатление, соответствующее вашему уровню и амбициям",
-        "en": "A professional impression that matches your level and ambition"
-      },
-      {
-        "ru": "Уверенность в пространстве — вы привлекаете и удерживаете внимание",
-        "en": "Confidence in the room — you attract and hold attention"
-      },
-      {
-        "ru": "Управление собственными невербальными реакциями",
-        "en": "Control over your own nonverbal reactions"
-      },
-      {
-        "ru": "Точное считывание собеседника и динамики общения",
-        "en": "Accurate reading of the counterpart and the dynamics of the conversation"
-      },
-      {
-        "ru": "Конструктивная реакция на давление и сложные ситуации",
-        "en": "Constructive response to pressure and difficult situations"
-      },
-      {
-        "ru": "Сильное присутствие в переговорах и деловых коммуникациях",
-        "en": "Strong presence in negotiations and business communication"
-      },
-      {
-        "ru": "Естественность и свобода — без игры в чужую роль",
-        "en": "Natural ease — without playing someone else's role"
-      }
-    ],
-    "goal": {
-      "ru": "Цель — не просто выглядеть увереннее. Цель — осознанно действовать в коммуникации и получать больше возможностей для достижения своих задач.",
-      "en": "The goal isn't just to look more confident. It's to act consciously in communication and gain more opportunities to reach your goals."
-    }
   },
   "programs": {
-    "title": {
-      "ru": "Индивидуальные программы",
-      "en": "Individual programs"
-    },
-    "subtitle": {
-      "ru": "Понятная система из четырёх шагов: диагностика → новый поведенческий код → стратегия для ситуаций высокой ставки → долгосрочное сопровождение. Все программы — индивидуально, онлайн или офлайн.",
-      "en": "A clear four-step system: diagnostics → a new behavioural code → strategy for high-stakes situations → long-term advisory. All programs are 1:1, online or in person."
-    },
     "items": [
       {
         "id": "body-scan",
-        "tag": {
-          "ru": "Diagnostics",
-          "en": "Diagnostics"
-        },
-        "name": {
-          "ru": "BODY SCAN",
-          "en": "BODY SCAN"
-        },
-        "sub": {
-          "ru": "Аудит невербального поведения",
-          "en": "Nonverbal behaviour audit"
-        },
-        "hook": {
-          "ru": "Вы знаете, какое впечатление производите на самом деле?",
-          "en": "Do you know what impression you actually make?"
-        },
-        "lead": {
-          "ru": "Профессиональная диагностика: мы анализируем короткое видео, находим сильные стороны, повторяющиеся привычки и моменты, которые ослабляют впечатление о вас. Вы получаете персональный Behavioral Profile по 7 параметрам.",
-          "en": "Professional diagnostics: we analyse a short video and identify your strengths, recurring habits and moments that weaken the impression you make. You receive a personal Behavioral Profile across 7 parameters."
-        },
-        "duration": {
-          "ru": "1 сессия · 60 минут",
-          "en": "1 session · 60 min"
-        },
-        "format": {
-          "ru": "Онлайн / офлайн",
-          "en": "Online / offline"
-        },
-        "price": 120,
-        "priceFrom": false,
-        "features": [
-          {
-            "ru": "Видеозапись 20–30 секунд",
-            "en": "A 20–30 second video"
-          },
-          {
-            "ru": "Индивидуальная сессия с экспертом — 60 минут",
-            "en": "1:1 session with the expert — 60 minutes"
-          },
-          {
-            "ru": "Подробный видеоанализ поведения",
-            "en": "Detailed video analysis of your behaviour"
-          },
-          {
-            "ru": "Анализ Perception Gap: желаемое и наблюдаемое впечатление",
-            "en": "Perception Gap analysis: intended vs observed impression"
-          },
-          {
-            "ru": "Behavioral Profile: карта сильных сторон и зон развития",
-            "en": "Behavioral Profile: map of strengths and growth areas"
-          },
-          {
-            "ru": "PDF-отчёт с индивидуальной маршрутной картой развития",
-            "en": "PDF report with your personal development roadmap"
-          }
+        "tag": { "ru": "Diagnostics", "en": "Diagnostics" },
+        "name": { "ru": "BODY SCAN", "en": "BODY SCAN" },
+        "sub": { "ru": "Аудит невербального поведения", "en": "Nonverbal behaviour audit" },
+        "hook": { "ru": "Вы знаете, какое впечатление производите на самом деле?", "en": "Do you know what impression you actually make?" },
+        "short": { "ru": "Посмотреть на себя со стороны и понять, с чего начать изменения.", "en": "See yourself from the outside and know where to start." },
+        "intro": [
+          { "ru": "Вы можете считать себя уверенным человеком, но замечали ли вы, как выглядите со стороны во время разговора, выступления или знакомства с новым партнёром?", "en": "You may consider yourself confident — but have you noticed how you look from the outside in a conversation, on stage or when meeting a new partner?" },
+          { "ru": "Возможно, вы слишком часто жестикулируете, теряете зрительный контакт, напряжённо держите руки или занимаете меньше пространства, чем вам хотелось бы. Часто мы просто не замечаем собственных привычек. И именно они могут влиять на то, как нас воспринимают окружающие.", "en": "Perhaps you gesture too often, lose eye contact, hold your hands tensely or take up less space than you would like. We often simply don't notice our own habits — and they may shape how others perceive us." },
+          { "ru": "BODY SCAN — это профессиональная диагностика вашего невербального поведения. Мы анализируем короткую видеозапись, определяем сильные стороны, повторяющиеся поведенческие привычки и моменты, которые могут ослаблять впечатление о вас. Вы получаете персональный Behavioral Profile — карту сильных сторон и зон развития.", "en": "BODY SCAN is a professional diagnosis of your nonverbal behaviour. We analyse a short video, identify strengths, recurring habits and moments that may weaken the impression you make. You receive a personal Behavioral Profile — a map of strengths and growth areas." }
         ],
+        "duration": { "ru": "1 сессия · 60 минут", "en": "1 session · 60 min" },
+        "format": { "ru": "Одна индивидуальная сессия онлайн или офлайн", "en": "One individual session, online or in person" },
+        "price": 120, "priceFrom": false,
+        "situations": [],
         "stages": [],
-        "result": {
-          "ru": "Это возможность посмотреть на себя со стороны и понять, с чего начать изменения.",
-          "en": "A chance to see yourself from the outside and know where to start."
-        },
-        "featured": false,
-        "payLink": ""
+        "includes": [
+          { "ru": "Видеозапись продолжительностью 20–30 секунд", "en": "A 20–30 second video recording" },
+          { "ru": "Индивидуальная сессия с экспертом — 60 минут", "en": "Individual session with the expert — 60 minutes" },
+          { "ru": "Подробный видеоанализ вашего поведения", "en": "Detailed video analysis of your behaviour" },
+          { "ru": "Выявление сильных сторон и зон развития", "en": "Strengths and growth areas identified" },
+          { "ru": "Анализ разрыва между желаемым впечатлением и наблюдаемым поведением", "en": "Analysis of the gap between the intended impression and observed behaviour" },
+          { "ru": "Персональные рекомендации", "en": "Personal recommendations" },
+          { "ru": "PDF-отчёт с индивидуальной маршрутной картой развития", "en": "PDF report with your personal development roadmap" }
+        ],
+        "outcomes": [
+          { "ru": "Понимание своих сильных невербальных сторон", "en": "Understanding of your nonverbal strengths" },
+          { "ru": "Осознание привычек, которые могут мешать производить желаемое впечатление", "en": "Awareness of habits that may get in the way of the impression you want" },
+          { "ru": "Представление о том, что именно стоит изменить", "en": "A clear idea of what to change" },
+          { "ru": "Персональный план дальнейшей работы", "en": "A personal plan for further work" }
+        ],
+        "result": { "ru": "Это возможность посмотреть на себя со стороны и понять, с чего начать изменения.", "en": "A chance to see yourself from the outside and understand where to start." },
+        "recommended": true, "flagship": false, "payLink": ""
       },
       {
         "id": "presence-code",
-        "tag": {
-          "ru": "Transformation",
-          "en": "Transformation"
-        },
-        "name": {
-          "ru": "PRESENCE CODE",
-          "en": "PRESENCE CODE"
-        },
-        "sub": {
-          "ru": "Невербальный код",
-          "en": "Nonverbal code"
-        },
-        "hook": {
-          "ru": "Ваше поведение должно работать на вас, а не против вас.",
-          "en": "Your behaviour should work for you, not against you."
-        },
-        "lead": {
-          "ru": "Уверенное поведение — это не одна правильная поза, а система. Мы последовательно работаем над невербальным поведением, внутренней устойчивостью и управлением собой под нагрузкой — и формируем фундамент вашего Executive Presence.",
-          "en": "Confident behaviour isn't one correct pose — it's a system. We work step by step on your nonverbal behaviour, inner stability and self-control under pressure — building the foundation of your Executive Presence."
-        },
-        "duration": {
-          "ru": "5 сессий по 60 минут",
-          "en": "5 × 60-min sessions"
-        },
-        "format": {
-          "ru": "Онлайн / офлайн",
-          "en": "Online / offline"
-        },
-        "price": 490,
-        "priceFrom": false,
-        "features": [
-          {
-            "ru": "5 индивидуальных сессий — 5 часов работы",
-            "en": "5 individual sessions — 5 hours of work"
-          },
-          {
-            "ru": "Видеоанализ поведения в динамике",
-            "en": "Video analysis of your behaviour over time"
-          },
-          {
-            "ru": "Авторские кинетические тренажёры и упражнения",
-            "en": "Proprietary kinetic drills and exercises"
-          },
-          {
-            "ru": "Дневник поведенческих переключений",
-            "en": "Behavioural switch diary"
-          },
-          {
-            "ru": "Повторная видеодиагностика и сравнение профиля",
-            "en": "Repeat video diagnostics and profile comparison"
-          },
-          {
-            "ru": "Сопровождение между встречами",
-            "en": "Support between sessions"
-          }
+        "tag": { "ru": "Transformation", "en": "Transformation" },
+        "name": { "ru": "PRESENCE CODE", "en": "PRESENCE CODE" },
+        "sub": { "ru": "Невербальный код", "en": "Nonverbal code" },
+        "hook": { "ru": "Ваше поведение должно работать на вас, а не против вас.", "en": "Your behaviour should work for you, not against you." },
+        "short": { "ru": "Системно изменить привычные модели поведения.", "en": "Change habitual behaviour patterns systematically." },
+        "intro": [
+          { "ru": "Вы можете знать, как нужно держаться на переговорах, понимать, что такое уверенная поза, и даже контролировать свои жесты. Но что происходит, когда вы волнуетесь? Когда вам задают неожиданный вопрос или разговор принимает неприятный оборот?", "en": "You may know how to carry yourself in negotiations, understand what a confident posture is and even control your gestures. But what happens when you are nervous? When you get an unexpected question or the conversation takes an unpleasant turn?" },
+          { "ru": "Старые привычки возвращаются. Появляется напряжение, движения становятся скованными или, наоборот, слишком активными. Потому что уверенное поведение — это не одна правильная поза. Это целая система.", "en": "Old habits return. Tension appears, movements become stiff or, on the contrary, too active. Because confident behaviour is not one correct pose. It is a whole system." },
+          { "ru": "PRESENCE CODE — авторская программа, в которой мы последовательно работаем над вашим невербальным поведением, внутренней устойчивостью и способностью управлять собой в разных ситуациях. Вы тренируете новые навыки, проверяете их на практике и постепенно формируете поведение, которое становится естественным.", "en": "PRESENCE CODE is a proprietary program in which we work step by step on your nonverbal behaviour, inner stability and ability to manage yourself in different situations. You train new skills, test them in practice and gradually build behaviour that becomes natural." }
         ],
+        "duration": { "ru": "5 сессий по 60 минут", "en": "5 × 60-min sessions" },
+        "format": { "ru": "5 индивидуальных стратегических сессий онлайн или офлайн по 60 минут", "en": "5 individual strategy sessions, online or in person, 60 minutes each" },
+        "price": 490, "priceFrom": false,
+        "situations": [],
         "stages": [
-          {
-            "key": "DECODE",
-            "text": {
-              "ru": "Расшифровать свой код: желаемое впечатление, самооценка, видео и Perception Gap",
-              "en": "Decode yourself: intended impression, self-assessment, video and Perception Gap"
-            }
-          },
-          {
-            "key": "STABILIZE",
-            "text": {
-              "ru": "Создать опору: дыхание, устойчивость, поведение при волнении",
-              "en": "Build grounding: breathing, stability, behaviour under stress"
-            }
-          },
-          {
-            "key": "EXPAND",
-            "text": {
-              "ru": "Управлять пространством и контактом: взгляд, дистанция, внимание",
-              "en": "Own space and contact: gaze, distance, attention"
-            }
-          },
-          {
-            "key": "REFINE",
-            "text": {
-              "ru": "Настроить сигналы: уверенность без давления, открытость без заискивания",
-              "en": "Tune your signals: confidence without pressure, openness without pleasing"
-            }
-          },
-          {
-            "key": "INTEGRATE",
-            "text": {
-              "ru": "Закрепить новую систему: переключение моделей и план развития",
-              "en": "Integrate: switching models and a self-development plan"
-            }
-          }
+          { "key": "DECODE", "title": { "ru": "Расшифровать свой код", "en": "Decode yourself" }, "text": { "ru": "Узнаём, какое впечатление вы хотите производить, как оцениваете себя и что действительно демонстрируете. Выявляем привычные модели поведения и точки расхождения.", "en": "We find out what impression you want to make, how you assess yourself and what you actually show. We identify habitual patterns and points of divergence." } },
+          { "key": "STABILIZE", "title": { "ru": "Создать внутреннюю опору", "en": "Build inner grounding" }, "text": { "ru": "Учимся замечать, как волнение и напряжение влияют на тело. Работаем с дыханием, устойчивостью и способностью сохранять управляемость поведения под нагрузкой.", "en": "We learn to notice how nerves and tension affect the body. We work with breathing, stability and staying in control under pressure." } },
+          { "key": "EXPAND", "title": { "ru": "Освоить пространство", "en": "Own the space" }, "text": { "ru": "Работаем со взглядом, дистанцией, положением тела, движением и взаимодействием с окружающими.", "en": "We work with gaze, distance, body position, movement and interaction with others." } },
+          { "key": "REFINE", "title": { "ru": "Настроить поведение", "en": "Refine behaviour" }, "text": { "ru": "Как быть уверенным, не становясь агрессивным? Открытым, но не навязчивым? Активным, но не суетливым? Учимся находить нужную степень выраженности.", "en": "How to be confident without being aggressive? Open but not pushy? Active but not fussy? We learn to find the right intensity." } },
+          { "key": "INTEGRATE", "title": { "ru": "Закрепить новые модели", "en": "Integrate new patterns" }, "text": { "ru": "Переносим освоенные навыки в реальные ситуации. Учимся замечать привычные реакции и осознанно переключаться на более подходящую модель поведения.", "en": "We transfer the skills into real situations, learning to notice habitual reactions and consciously switch to a more suitable behaviour model." } }
         ],
-        "result": {
-          "ru": "Не набор выученных жестов, а осознанная и управляемая система поведения.",
-          "en": "Not a set of learned gestures, but a conscious, controllable system of behaviour."
-        },
-        "featured": true,
-        "payLink": ""
+        "includes": [
+          { "ru": "5 индивидуальных сессий — всего 5 часов работы", "en": "5 individual sessions — 5 hours of work in total" },
+          { "ru": "Видеоанализ поведения в динамике", "en": "Video analysis of behaviour over time" },
+          { "ru": "Индивидуальные практические упражнения", "en": "Individual practical exercises" },
+          { "ru": "Авторские кинетические тренажёры", "en": "Proprietary kinetic drills" },
+          { "ru": "Работа с внутренней устойчивостью и поведенческими привычками", "en": "Work on inner stability and behavioural habits" },
+          { "ru": "Задания для самостоятельной практики", "en": "Assignments for independent practice" },
+          { "ru": "Дневник поведенческих переключений", "en": "Behavioural switch diary" },
+          { "ru": "Сопровождение между встречами", "en": "Support between sessions" }
+        ],
+        "outcomes": [
+          { "ru": "Вы лучше понимаете, какое впечатление производите и почему", "en": "You better understand what impression you make and why" },
+          { "ru": "Умеете замечать и регулировать реакции тела в напряжённых ситуациях", "en": "You notice and regulate your body's reactions in tense situations" },
+          { "ru": "Увереннее используете взгляд, жесты, движения и пространство", "en": "You use gaze, gestures, movement and space with more confidence" },
+          { "ru": "Можете менять интенсивность поведения в зависимости от ситуации", "en": "You can adjust the intensity of your behaviour to the situation" },
+          { "ru": "Становитесь более последовательными, естественными и убедительными в общении", "en": "You become more consistent, natural and convincing" },
+          { "ru": "Перестаёте зависеть от случайных реакций и автоматических моделей", "en": "You stop depending on random reactions and automatic patterns" }
+        ],
+        "result": { "ru": "Результат — не набор выученных жестов, а более осознанная и управляемая система поведения.", "en": "The result is not a set of learned gestures, but a more conscious and controllable system of behaviour." },
+        "recommended": false, "flagship": false, "payLink": ""
       },
       {
         "id": "presence-strategy",
-        "tag": {
-          "ru": "High-stakes preparation",
-          "en": "High-stakes preparation"
-        },
-        "name": {
-          "ru": "PRESENCE STRATEGY",
-          "en": "PRESENCE STRATEGY"
-        },
-        "sub": {
-          "ru": "Стратегия влияния",
-          "en": "Influence strategy"
-        },
-        "hook": {
-          "ru": "Одна важная встреча может изменить многое. Подготовьтесь к ней.",
-          "en": "One important meeting can change a lot. Be ready for it."
-        },
-        "lead": {
-          "ru": "Индивидуальная подготовка к конкретной ситуации высокой ставки: переговоры и сделки, встреча с инвестором, выступление, защита проекта, собеседование, сложный разговор. Отрабатываем не только идеальный сценарий, но и стресс-сценарии.",
-          "en": "Individual preparation for a specific high-stakes situation: negotiations and deals, an investor meeting, a keynote, a project defence, an interview, a difficult conversation. We rehearse not only the ideal scenario, but stress scenarios too."
-        },
-        "duration": {
-          "ru": "3 сессии по 60 минут",
-          "en": "3 × 60-min sessions"
-        },
-        "format": {
-          "ru": "Онлайн / офлайн",
-          "en": "Online / offline"
-        },
-        "price": 590,
-        "priceFrom": true,
-        "features": [
-          {
-            "ru": "Анализ ситуации, участников и желаемого впечатления",
-            "en": "Analysis of the situation, participants and intended impression"
-          },
-          {
-            "ru": "Персональная поведенческая модель под вашу цель",
-            "en": "A personal behaviour model for your goal"
-          },
-          {
-            "ru": "Видеоанализ ключевых невербальных рисков",
-            "en": "Video analysis of key nonverbal risks"
-          },
-          {
-            "ru": "Стресс-сценарии: неудобный вопрос, возражение, перебивание, давление",
-            "en": "Stress scenarios: awkward questions, objections, interruptions, pressure"
-          },
-          {
-            "ru": "Репетиция и моделирование встречи",
-            "en": "Rehearsal and simulation of the meeting"
-          }
+        "tag": { "ru": "High-stakes preparation", "en": "High-stakes preparation" },
+        "name": { "ru": "PRESENCE STRATEGY", "en": "PRESENCE STRATEGY" },
+        "sub": { "ru": "Стратегия влияния", "en": "Influence strategy" },
+        "hook": { "ru": "Одна важная встреча может изменить многое. Подготовьтесь к ней.", "en": "One important meeting can change a lot. Prepare for it." },
+        "short": { "ru": "Подготовиться к конкретной важной встрече.", "en": "Prepare for a specific important meeting." },
+        "intro": [
+          { "ru": "Предстоят переговоры, презентация проекта, выступление перед инвесторами или разговор, от которого зависит важное решение? Вы можете прекрасно знать материал и иметь сильные аргументы. Но в решающий момент важно, как вы входите в контакт, держите внимание, реагируете на вопросы, возражения и давление.", "en": "Negotiations, a project presentation, an investor pitch or a conversation that decides something important ahead? You may know the material perfectly and have strong arguments. But at the decisive moment what matters is how you make contact, hold attention and respond to questions, objections and pressure." },
+          { "ru": "PRESENCE STRATEGY — индивидуальная подготовка к конкретной ситуации, в которой важно произвести нужное впечатление и убедительно представить свою позицию. Мы разберём именно вашу задачу и подготовим поведение под неё — включая сценарии, когда что-то идёт не по плану.", "en": "PRESENCE STRATEGY is individual preparation for a specific situation where you need to make the right impression and present your position convincingly. We work on your exact task and prepare your behaviour for it — including scenarios where things don't go to plan." }
+        ],
+        "duration": { "ru": "3 сессии по 60 минут", "en": "3 × 60-min sessions" },
+        "format": { "ru": "3 индивидуальные стратегические сессии онлайн или офлайн по 60 минут", "en": "3 individual strategy sessions, online or in person, 60 minutes each" },
+        "price": 590, "priceFrom": true,
+        "situations": [
+          { "ru": "Деловые переговоры и заключение сделок", "en": "Business negotiations and closing deals" },
+          { "ru": "Привлечение инвестиций и встречи с партнёрами", "en": "Fundraising and partner meetings" },
+          { "ru": "Публичные выступления и презентации", "en": "Public speaking and presentations" },
+          { "ru": "Собеседования и встречи с потенциальными работодателями", "en": "Job interviews and meetings with potential employers" },
+          { "ru": "Защита проектов и важных решений", "en": "Defending projects and key decisions" },
+          { "ru": "Сложные разговоры и ситуации профессионального давления", "en": "Difficult conversations and professional pressure" }
         ],
         "stages": [
-          {
-            "key": "ANALYZE",
-            "text": {
-              "ru": "Цель, собеседники, возможные сложности и поведение, которое может мешать",
-              "en": "Goal, counterparts, likely difficulties and behaviour that may get in the way"
-            }
-          },
-          {
-            "key": "DESIGN",
-            "text": {
-              "ru": "Контакт, внимание, пространство, голос, взгляд и жесты — в разных сценариях",
-              "en": "Contact, attention, space, voice, gaze and gestures — across scenarios"
-            }
-          },
-          {
-            "key": "REHEARSE",
-            "text": {
-              "ru": "Моделирование встречи и сбоев, видеоанализ, корректировка",
-              "en": "Simulating the meeting and disruptions, video review, adjustment"
-            }
-          }
+          { "key": "ANALYZE", "title": { "ru": "Анализ ситуации", "en": "Situation analysis" }, "text": { "ru": "Разбираем предстоящую встречу: цель, собеседники, возможные сложности, желаемое впечатление и поведение, которое может ему мешать.", "en": "We break down the upcoming meeting: your goal, counterparts, likely difficulties, the intended impression and behaviour that may get in the way." } },
+          { "key": "DESIGN", "title": { "ru": "Проектирование поведения", "en": "Behaviour design" }, "text": { "ru": "Определяем, как выстраивать контакт, управлять вниманием, использовать пространство, голос, взгляд и жесты. Продумываем поведение в разных сценариях, включая неожиданные вопросы и возражения.", "en": "We define how to build contact, manage attention and use space, voice, gaze and gestures, planning behaviour for different scenarios including unexpected questions and objections." } },
+          { "key": "REHEARSE", "title": { "ru": "Репетиция", "en": "Rehearsal" }, "text": { "ru": "Моделируем встречу, отрабатываем ключевые моменты, анализируем видеозапись и корректируем поведение — не только в идеальном сценарии, но и когда что-то идёт не по плану.", "en": "We simulate the meeting, rehearse key moments, review the video and adjust behaviour — not only in the ideal scenario, but when things go off-plan." } }
         ],
-        "result": {
-          "ru": "Вы приходите на важную встречу не только с аргументами, но и с пониманием, как представить себя и свою позицию — и готовы к неожиданным поворотам.",
-          "en": "You arrive not only with arguments, but knowing how to present yourself and your position — ready for unexpected turns."
-        },
-        "featured": false,
-        "payLink": ""
+        "includes": [
+          { "ru": "3 индивидуальные стратегические сессии — всего 3 часа работы", "en": "3 individual strategy sessions — 3 hours of work in total" },
+          { "ru": "Анализ предстоящей ситуации и её участников", "en": "Analysis of the upcoming situation and its participants" },
+          { "ru": "Разработка персональной поведенческой модели под конкретную цель", "en": "A personal behaviour model for your specific goal" },
+          { "ru": "Видеоанализ ключевых невербальных рисков", "en": "Video analysis of key nonverbal risks" },
+          { "ru": "Моделирование встречи и возможных сценариев", "en": "Simulation of the meeting and possible scenarios" },
+          { "ru": "Репетиция сложных моментов и неожиданных вопросов", "en": "Rehearsal of difficult moments and unexpected questions" },
+          { "ru": "Персональные рекомендации", "en": "Personal recommendations" }
+        ],
+        "outcomes": [
+          { "ru": "Понимание того, как вести себя в конкретной ситуации", "en": "Clarity on how to behave in the specific situation" },
+          { "ru": "Подготовленную модель поведения под вашу задачу", "en": "A prepared behaviour model for your task" },
+          { "ru": "Навык сохранять устойчивость при вопросах, возражениях и неожиданностях", "en": "The ability to stay steady under questions, objections and surprises" },
+          { "ru": "Больше уверенности в собственной подаче", "en": "More confidence in your delivery" },
+          { "ru": "Возможность сосредоточиться на содержании разговора", "en": "Freedom to focus on the content of the conversation" }
+        ],
+        "result": { "ru": "Вы приходите на важную встречу не просто с подготовленными аргументами, а с пониманием того, как представить себя и свою позицию.", "en": "You arrive at an important meeting not only with prepared arguments, but knowing how to present yourself and your position." },
+        "recommended": false, "flagship": false, "payLink": ""
       },
       {
         "id": "presence-advisory",
-        "tag": {
-          "ru": "Executive advisory",
-          "en": "Executive advisory"
-        },
-        "name": {
-          "ru": "PRESENCE ADVISORY",
-          "en": "PRESENCE ADVISORY"
-        },
-        "sub": {
-          "ru": "Индивидуальный консалтинг",
-          "en": "Individual advisory"
-        },
-        "hook": {
-          "ru": "Ваше присутствие — часть вашего профессионального капитала.",
-          "en": "Your presence is part of your professional capital."
-        },
-        "lead": {
-          "ru": "Трёхмесячное сопровождение руководителей, предпринимателей и публичных экспертов. Работаем с вашей реальной профессиональной жизнью: разбираем записи переговоров, совещаний и выступлений и формируем устойчивое лидерское присутствие.",
-          "en": "Three months of advisory for executives, entrepreneurs and public experts. We work with your real professional life — reviewing recordings of negotiations, meetings and talks — to build a stable leadership presence."
-        },
-        "duration": {
-          "ru": "3 месяца · 8 сессий по 90 минут",
-          "en": "3 months · 8 × 90-min sessions"
-        },
-        "format": {
-          "ru": "Индивидуально, конфиденциально",
-          "en": "1:1, confidential"
-        },
-        "price": 2100,
-        "priceFrom": false,
-        "features": [
-          {
-            "ru": "8 стратегических сессий — 12 часов работы",
-            "en": "8 strategy sessions — 12 hours of work"
-          },
-          {
-            "ru": "Первичная диагностика и Behavioral Profile",
-            "en": "Initial diagnostics and Behavioral Profile"
-          },
-          {
-            "ru": "Разбор реальных переговоров, встреч и выступлений",
-            "en": "Review of real negotiations, meetings and talks"
-          },
-          {
-            "ru": "Поведение в условиях давления и высокой ответственности",
-            "en": "Behaviour under pressure and high responsibility"
-          },
-          {
-            "ru": "Подготовка к ключевым переговорам и выступлениям",
-            "en": "Preparation for key negotiations and talks"
-          },
-          {
-            "ru": "Поддержка и ответы на вопросы между сессиями",
-            "en": "Support and answers between sessions"
-          },
-          {
-            "ru": "Финальная оценка динамики и маршрут развития",
-            "en": "Final progress review and development roadmap"
-          }
+        "tag": { "ru": "Executive advisory", "en": "Executive advisory" },
+        "name": { "ru": "PRESENCE ADVISORY", "en": "PRESENCE ADVISORY" },
+        "sub": { "ru": "Индивидуальный консалтинг", "en": "Individual advisory" },
+        "hook": { "ru": "Ваше присутствие — часть вашего профессионального капитала.", "en": "Your presence is part of your professional capital." },
+        "short": { "ru": "Долгосрочно развивать лидерское присутствие и влияние.", "en": "Develop leadership presence and influence long-term." },
+        "intro": [
+          { "ru": "Для руководителя, предпринимателя или публичного эксперта важно не просто хорошо выглядеть на одной встрече. Важно, чтобы профессиональный уровень, личный авторитет и способность влиять на людей считывались в повседневной работе: на переговорах, совещаниях, выступлениях и в сложных разговорах.", "en": "For an executive, entrepreneur or public expert it's not enough to look good in one meeting. Your professional level, personal authority and ability to influence people need to come across in everyday work: in negotiations, meetings, keynotes and difficult conversations." },
+          { "ru": "PRESENCE ADVISORY — трёхмесячный индивидуальный консалтинг, в котором мы последовательно развиваем вашу систему невербального поведения и лидерского присутствия. Мы работаем не с абстрактными упражнениями, а с вашей реальной профессиональной жизнью: разбираем записи встреч и выступлений, выявляем повторяющиеся модели и находим способы сделать ваше присутствие более уверенным, естественным и убедительным.", "en": "PRESENCE ADVISORY is three months of individual advisory in which we develop your system of nonverbal behaviour and leadership presence step by step. We work not with abstract exercises but with your real professional life: reviewing recordings of meetings and talks, identifying recurring patterns and making your presence more confident, natural and convincing." }
         ],
-        "stages": [
-          {
-            "key": "DIAGNOSE",
-            "text": {
-              "ru": "Behavioral Profile, Perception Gap",
-              "en": "Behavioral Profile, Perception Gap"
-            }
-          },
-          {
-            "key": "STABILIZE",
-            "text": {
-              "ru": "State Management",
-              "en": "State Management"
-            }
-          },
-          {
-            "key": "DEVELOP",
-            "text": {
-              "ru": "Behavioral Gradients, Interaction Awareness",
-              "en": "Behavioral Gradients, Interaction Awareness"
-            }
-          },
-          {
-            "key": "ADAPT",
-            "text": {
-              "ru": "Behavioral Switch",
-              "en": "Behavioral Switch"
-            }
-          },
-          {
-            "key": "INTEGRATE",
-            "text": {
-              "ru": "Behavioral Diary, разбор реальных ситуаций",
-              "en": "Behavioral Diary, review of real situations"
-            }
-          }
+        "duration": { "ru": "3 месяца · 8 сессий по 90 минут", "en": "3 months · 8 × 90-min sessions" },
+        "format": { "ru": "3 месяца индивидуального сопровождения", "en": "3 months of individual advisory" },
+        "price": 2100, "priceFrom": false,
+        "situations": [],
+        "stages": [],
+        "includes": [
+          { "ru": "8 индивидуальных стратегических сессий по 90 минут — всего 12 часов работы", "en": "8 individual 90-minute strategy sessions — 12 hours of work in total" },
+          { "ru": "Первичная диагностика невербального поведения", "en": "Initial diagnosis of nonverbal behaviour" },
+          { "ru": "Разбор реальных переговоров, встреч и выступлений", "en": "Review of real negotiations, meetings and talks" },
+          { "ru": "Видеоанализ ключевых невербальных рисков", "en": "Video analysis of key nonverbal risks" },
+          { "ru": "Разработка персональной системы невербального поведения", "en": "A personal system of nonverbal behaviour" },
+          { "ru": "Работа с внутренней устойчивостью и поведением в условиях давления", "en": "Work on inner stability and behaviour under pressure" },
+          { "ru": "Развитие навыков управления пространством и взаимодействием", "en": "Skills for managing space and interaction" },
+          { "ru": "Подготовка к важным переговорам, выступлениям и встречам", "en": "Preparation for key negotiations, talks and meetings" },
+          { "ru": "Индивидуальные задания и рекомендации между сессиями", "en": "Individual assignments and recommendations between sessions" },
+          { "ru": "Поддержка и ответы на вопросы в течение программы", "en": "Support and answers throughout the program" },
+          { "ru": "Финальная оценка динамики и маршрут дальнейшего развития", "en": "Final progress review and further development roadmap" }
         ],
-        "result": {
-          "ru": "Поведение перестаёт быть реакцией на обстоятельства и становится осознанным инструментом профессионального влияния.",
-          "en": "Behaviour stops being a reaction to circumstances and becomes a conscious instrument of professional influence."
-        },
-        "featured": false,
-        "payLink": ""
+        "outcomes": [
+          { "ru": "Вы лучше понимаете, как ваше поведение влияет на впечатление окружающих", "en": "You better understand how your behaviour affects others' impressions" },
+          { "ru": "Умеете сохранять устойчивость в ситуациях высокой ответственности", "en": "You stay steady in situations of high responsibility" },
+          { "ru": "Увереннее проявляете лидерские качества без искусственной демонстрации власти", "en": "You show leadership more confidently without artificial displays of power" },
+          { "ru": "Гибко меняете поведение в зависимости от людей и обстоятельств", "en": "You adapt your behaviour flexibly to people and circumstances" },
+          { "ru": "Лучше управляете контактом, вниманием и динамикой взаимодействия", "en": "You manage contact, attention and the dynamics of interaction better" },
+          { "ru": "Формируете последовательное профессиональное присутствие в разных ситуациях", "en": "You build a consistent professional presence across situations" }
+        ],
+        "result": { "ru": "Ваше поведение перестаёт быть случайной реакцией на обстоятельства и становится осознанным инструментом профессионального влияния.", "en": "Your behaviour stops being a random reaction to circumstances and becomes a conscious instrument of professional influence." },
+        "recommended": false, "flagship": true, "payLink": ""
       }
     ],
     "start": {
-      "title": {
-        "ru": "С чего начать?",
-        "en": "Where to start?"
-      },
+      "title": { "ru": "С чего начать?", "en": "Where to start?" },
+      "text": { "ru": "Необязательно сразу выбирать большую программу.", "en": "You don't have to choose a big program right away." },
       "items": [
-        {
-          "product": "body-scan",
-          "text": {
-            "ru": "Не знаете, что выбрать — начните с BODY SCAN: увидите сильные стороны, зоны развития и поймёте, какой формат нужен сейчас.",
-            "en": "Not sure? Start with a BODY SCAN: see your strengths, growth areas and which format you need now."
-          }
-        },
-        {
-          "product": "presence-strategy",
-          "text": {
-            "ru": "Впереди конкретная важная встреча — PRESENCE STRATEGY.",
-            "en": "A specific important meeting ahead — PRESENCE STRATEGY."
-          }
-        },
-        {
-          "product": "presence-code",
-          "text": {
-            "ru": "Хотите системно изменить привычные модели поведения — PRESENCE CODE.",
-            "en": "Want to change habitual behaviour systematically — PRESENCE CODE."
-          }
-        },
-        {
-          "product": "presence-advisory",
-          "text": {
-            "ru": "Долгосрочное развитие лидерского присутствия и влияния — PRESENCE ADVISORY.",
-            "en": "Long-term development of leadership presence and influence — PRESENCE ADVISORY."
-          }
-        }
+        { "product": "body-scan", "text": { "ru": "Рекомендуемая точка входа — BODY SCAN: увидеть сильные стороны, определить зоны развития и понять, какой формат полезен сейчас.", "en": "Recommended entry point — BODY SCAN: see your strengths, define growth areas and find the format you need now." } },
+        { "product": "presence-strategy", "text": { "ru": "Впереди конкретная важная встреча — PRESENCE STRATEGY.", "en": "A specific important meeting ahead — PRESENCE STRATEGY." } },
+        { "product": "presence-code", "text": { "ru": "Хотите системно изменить привычные модели поведения — PRESENCE CODE.", "en": "Want to change habitual patterns systematically — PRESENCE CODE." } },
+        { "product": "presence-advisory", "text": { "ru": "Долгосрочное развитие лидерского присутствия — PRESENCE ADVISORY.", "en": "Long-term development of leadership presence — PRESENCE ADVISORY." } }
       ]
     }
   },
+  "corporatePage": {
+    "eyebrow": { "ru": "Corporate Business Solutions", "en": "Corporate Business Solutions" },
+    "title": { "ru": "Можно потерять клиента ещё до того, как прозвучит коммерческое предложение", "en": "You can lose a client before your proposal is even heard" },
+    "subtitle": { "ru": "Сильный продукт. Профессиональная команда. Хорошая стратегия. Но достаточно ли этого, чтобы добиваться результата в деловом общении?", "en": "A strong product. A professional team. A good strategy. But is that enough to get results in business communication?" },
+    "problem": [
+      { "ru": "Менеджер теряется, когда клиент говорит, что у конкурентов дешевле. Руководитель не может донести своё решение до команды. Специалист отлично знает продукт, но не умеет убедительно его представить. На важных переговорах сотрудники уступают инициативу, хотя обладают необходимой компетенцией.", "en": "A manager gets lost when the client says competitors are cheaper. A leader can't get a decision across to the team. A specialist knows the product perfectly but can't present it convincingly. In key negotiations people give away the initiative despite having the competence." },
+      { "ru": "Такие ситуации не всегда связаны с недостатком знаний или опыта. Иногда проблема в том, как человек ведёт себя в момент общения: как устанавливает контакт, слушает, аргументирует, реагирует на давление и представляет свою позицию.", "en": "Such situations are not always about a lack of knowledge or experience. Sometimes the problem is how a person behaves in the moment: how they build contact, listen, argue, react to pressure and present their position." }
+    ],
+    "workTitle": { "ru": "С чем работаем", "en": "What we work with" },
+    "workText": { "ru": "Деловое взаимодействие по-прежнему зависит от людей. Я помогаю компаниям работать с тем, что часто остаётся за пределами стандартного обучения:", "en": "Business interaction still depends on people. I help companies work with what often stays outside standard training:" },
+    "work": [
+      { "ru": "как сотрудники устанавливают и поддерживают деловой контакт", "en": "how employees build and maintain business contact" },
+      { "ru": "какое впечатление производят на клиентов и партнёров", "en": "what impression they make on clients and partners" },
+      { "ru": "как ведут себя при возражениях, давлении и конфликте", "en": "how they behave under objections, pressure and conflict" },
+      { "ru": "насколько убедительно представляют свои идеи и решения", "en": "how convincingly they present ideas and decisions" },
+      { "ru": "как используют голос, взгляд, жесты и пространство", "en": "how they use voice, gaze, gestures and space" },
+      { "ru": "что помогает им сохранять инициативу, а что мешает", "en": "what helps them keep the initiative — and what gets in the way" }
+    ],
+    "ethics": { "ru": "Мы не оцениваем личность человека и не пытаемся угадать его мысли по жестам. Мы анализируем наблюдаемое поведение в конкретных рабочих ситуациях и определяем, что можно изменить для более эффективного взаимодействия.", "en": "We don't assess personality or try to read minds from gestures. We analyse observable behaviour in specific work situations and define what can change for more effective interaction." },
+    "roiTitle": { "ru": "Behavioral ROI: как оценить результат", "en": "Behavioral ROI: how results are assessed" },
+    "roiText": { "ru": "Нам важно не только провести диагностику или обучение, но и понять, что изменилось после работы. Если формат программы позволяет, мы сравниваем поведение участников до и после обучения или консалтинга.", "en": "It matters to us not only to run diagnostics or training, but to understand what changed afterwards. Where the format allows, we compare participants' behaviour before and after training or advisory." },
+    "roi": [
+      { "ru": "Качество установления контакта", "en": "Quality of building contact" },
+      { "ru": "Умение слушать и выявлять потребности", "en": "Listening and discovering needs" },
+      { "ru": "Реакция на возражения и сложные вопросы", "en": "Response to objections and difficult questions" },
+      { "ru": "Удержание инициативы в разговоре", "en": "Keeping the initiative in conversation" },
+      { "ru": "Убедительность представления продукта и решений", "en": "Persuasiveness in presenting products and decisions" },
+      { "ru": "Поведение в условиях давления и неопределённости", "en": "Behaviour under pressure and uncertainty" }
+    ],
+    "roiNote": { "ru": "Результат — не просто впечатление от тренинга, а понятная картина изменений, основанная на наблюдениях. Behavioral ROI оценивает динамику поведения и не является гарантией финансового результата.", "en": "The result is not just an impression of the training, but a clear picture of change based on observation. Behavioral ROI measures behavioural progress and is not a guarantee of financial outcome." },
+    "processTitle": { "ru": "Как строится работа с компанией", "en": "How we work with a company" },
+    "process": [
+      { "title": { "ru": "Знакомство и постановка задачи", "en": "Intro and brief" }, "text": { "ru": "Какая проблема беспокоит компанию и какого результата ожидает руководитель.", "en": "What problem concerns the company and what result leadership expects." } },
+      { "title": { "ru": "Выбор формата", "en": "Choosing the format" }, "text": { "ru": "Аудит, корпоративный тренинг, симуляция или индивидуальный консалтинг.", "en": "Audit, corporate training, simulation or individual advisory." } },
+      { "title": { "ru": "Диагностика и практика", "en": "Diagnostics and practice" }, "text": { "ru": "Анализируем поведение, разбираем ситуации, моделируем рабочие сценарии.", "en": "We analyse behaviour, review situations and simulate work scenarios." } },
+      { "title": { "ru": "Рекомендации и план", "en": "Recommendations and plan" }, "text": { "ru": "Конкретные выводы и что нужно изменить.", "en": "Concrete conclusions and what needs to change." } },
+      { "title": { "ru": "Проверка динамики", "en": "Progress check" }, "text": { "ru": "При необходимости — повторный анализ и оценка изменений.", "en": "If needed — repeat analysis and assessment of change." } }
+    ],
+    "audienceTitle": { "ru": "Для кого", "en": "Who it's for" },
+    "audienceText": { "ru": "Для компаний, в которых результат зависит от качества человеческого взаимодействия:", "en": "For companies where results depend on the quality of human interaction:" },
+    "audience": [
+      { "ru": "Собственники бизнеса и CEO", "en": "Business owners and CEOs" },
+      { "ru": "Руководители и управленческие команды", "en": "Managers and leadership teams" },
+      { "ru": "Отделы продаж и развития бизнеса", "en": "Sales and business development teams" },
+      { "ru": "Менеджеры по работе с ключевыми клиентами", "en": "Key account managers" },
+      { "ru": "Компании, ведущие переговоры с международными партнёрами", "en": "Companies negotiating with international partners" },
+      { "ru": "Организации, которые хотят повысить качество коммуникации внутри команды", "en": "Organisations improving communication within the team" }
+    ],
+    "ctaTitle": { "ru": "Давайте посмотрим, что происходит в вашей компании", "en": "Let's look at what's happening in your company" },
+    "ctaText": { "ru": "Возможно, вашей команде не нужны ещё одни общие знания о продажах или коммуникации. Возможно, ей нужно увидеть, что именно происходит на встречах с клиентами и какие поведенческие навыки стоит развивать в первую очередь. Расскажите, с какой задачей сталкивается ваша компания, — я предложу подходящий формат работы.", "en": "Perhaps your team doesn't need more general knowledge about sales or communication. Perhaps it needs to see what actually happens in client meetings and which behavioural skills to develop first. Tell me about your company's challenge and I'll suggest the right format." },
+    "priceNote": { "ru": "Указана ориентировочная стоимость базового формата, рассчитанная по рынку аналогичных услуг в Европе. Итоговое предложение — после брифа: зависит от числа участников, объёма материала и формата. Договор, счёт, NDA по запросу.", "en": "Indicative base-format pricing, benchmarked against similar services in Europe. The final proposal follows a brief and depends on the number of participants, volume of material and format. Contract, invoice and NDA on request." }
+  },
   "corporate": {
-    "title": {
-      "ru": "Для компаний",
-      "en": "For companies"
-    },
-    "subtitle": {
-      "ru": "Не «тренинг по языку тела», а снижение риска в переговорах и управлении. Стоимость диагностики команды несопоставима со стоимостью одного потерянного контракта.",
-      "en": "Not a \"body language training\", but lower risk in negotiations and leadership. The cost of diagnosing a team is nothing compared to the cost of one lost contract."
-    },
     "tiers": [
       {
-        "id": "negotiation-audit",
-        "name": {
-          "ru": "Behavioral Audit for Negotiation Teams",
-          "en": "Behavioral Audit for Negotiation Teams"
-        },
-        "lead": {
-          "ru": "Компания даёт несколько ключевых переговорщиков — я анализирую их поведение и выявляю риски, которые стоят сделок",
-          "en": "You nominate key negotiators — I analyse their behaviour and identify the risks that cost deals"
-        },
-        "duration": {
-          "ru": "3–5 переговорщиков · 2–4 недели",
-          "en": "3–5 negotiators · 2–4 weeks"
-        },
-        "price": 1500,
-        "priceFrom": true,
-        "features": [
-          {
-            "ru": "Behavioral Profile каждого участника",
-            "en": "Behavioral Profile for each participant"
-          },
-          {
-            "ru": "Выявление рисков и индивидуальных паттернов",
-            "en": "Risks and individual patterns identified"
-          },
-          {
-            "ru": "Рекомендации для каждого и для команды",
-            "en": "Recommendations for each person and the team"
-          },
-          {
-            "ru": "Отчёт для CEO / HR",
-            "en": "Report for the CEO / HR"
-          }
+        "id": "team-audit",
+        "num": "01",
+        "name": { "ru": "BEHAVIORAL TEAM AUDIT", "en": "BEHAVIORAL TEAM AUDIT" },
+        "sub": { "ru": "Аудит поведения команды", "en": "Team behaviour audit" },
+        "short": { "ru": "Почему одни сотрудники успешно ведут переговоры, а другие теряют контакт с клиентом? Анализируем реальные встречи, выявляем сильные стороны, ошибки и зоны развития.", "en": "Why do some employees negotiate successfully while others lose the client? We analyse real meetings and identify strengths, mistakes and growth areas." },
+        "hook": { "ru": "Вы знаете, как ваши сотрудники общаются с клиентами на самом деле?", "en": "Do you know how your employees actually communicate with clients?" },
+        "intro": [
+          { "ru": "Результаты продаж и переговоров не всегда отражают, что именно происходит во время общения с клиентом. Менеджер может хорошо знать продукт, но перебивать собеседника, не замечать сигналы потери интереса, слишком быстро уступать при обсуждении цены или не уметь перевести разговор к следующему шагу.", "en": "Sales and negotiation results don't always show what actually happens in a client conversation. A manager may know the product well but interrupt, miss signs of lost interest, concede too quickly on price or fail to move to the next step." },
+          { "ru": "BEHAVIORAL TEAM AUDIT — диагностика поведения сотрудников на основе реальных деловых встреч и переговоров.", "en": "BEHAVIORAL TEAM AUDIT is a diagnosis of employee behaviour based on real business meetings and negotiations." }
         ],
+        "signatureTitle": { "ru": "Что входит в программу", "en": "What the program includes" },
+        "steps": [
+          { "key": "01", "title": { "ru": "Сбор материала", "en": "Collecting material" }, "text": { "ru": "Определяем задачи компании, выбираем рабочие ситуации и записи встреч. Записи используются при наличии необходимых согласий и с соблюдением требований конфиденциальности.", "en": "We define the company's goals and select work situations and meeting recordings — used only with the necessary consents and under confidentiality requirements." } },
+          { "key": "02", "title": { "ru": "Анализ поведения", "en": "Behaviour analysis" }, "text": { "ru": "Установление контакта, слушание, вопросы, аргументация, голос, взгляд, жесты, реакции на возражения и управление разговором.", "en": "Building contact, listening, questions, argumentation, voice, gaze, gestures, responses to objections and managing the conversation." } },
+          { "key": "03", "title": { "ru": "Выявление закономерностей", "en": "Finding patterns" }, "text": { "ru": "Сильные стороны, повторяющиеся ошибки и ситуации, в которых сотрудники теряют эффективность.", "en": "Strengths, recurring mistakes and situations where employees lose effectiveness." } },
+          { "key": "04", "title": { "ru": "Behavioral SWOT", "en": "Behavioral SWOT" }, "text": { "ru": "Сильные стороны, уязвимые места, возможности развития и потенциальные риски в рабочих ситуациях.", "en": "Strengths, vulnerabilities, development opportunities and potential risks in work situations." } },
+          { "key": "05", "title": { "ru": "Рекомендации", "en": "Recommendations" }, "text": { "ru": "Приоритеты развития для отдельных сотрудников и команды.", "en": "Development priorities for individuals and the team." } }
+        ],
+        "params": [],
+        "gets": [
+          { "ru": "Аналитический отчёт по итогам аудита", "en": "Analytical audit report" },
+          { "ru": "Профили поведенческих сильных сторон и зон развития", "en": "Profiles of behavioural strengths and growth areas" },
+          { "ru": "Разбор конкретных эпизодов встреч", "en": "Review of specific meeting episodes" },
+          { "ru": "Общую карту команды", "en": "Overall team map" },
+          { "ru": "Рекомендации руководителю: что развивать в первую очередь и с кем работать индивидуально", "en": "Recommendations for the manager: what to develop first and who needs individual work" }
+        ],
+        "value": { "ru": "Вместо общих предположений о качестве работы сотрудников руководитель получает предметную картину того, что происходит в деловом общении и где есть возможности для улучшения.", "en": "Instead of general assumptions about employees' work, leadership gets a concrete picture of what happens in business communication and where improvement is possible." },
+        "price": 2400, "priceFrom": true,
+        "priceUnit": { "ru": "до 5 сотрудников · +390 € за каждого следующего", "en": "up to 5 employees · +€390 per additional person" },
+        "featured": false
+      },
+      {
+        "id": "case-lab",
+        "num": "02",
+        "name": { "ru": "BEHAVIORAL CASE LAB", "en": "BEHAVIORAL CASE LAB" },
+        "sub": { "ru": "Корпоративные тренинги на реальных кейсах", "en": "Corporate training on real cases" },
+        "short": { "ru": "Не абстрактные упражнения, а ситуации из вашей компании. Разбираем, останавливаем, меняем модель поведения и повторяем разговор.", "en": "Not abstract exercises but situations from your company. We analyse, stop, change the behaviour model and replay the conversation." },
+        "hook": { "ru": "Сколько ещё тренингов должны пройти сотрудники, чтобы начать применять знания в работе?", "en": "How many more trainings do employees need before they apply what they learn?" },
+        "intro": [
+          { "ru": "Многие корпоративные тренинги заканчиваются одинаково: сотрудники получают новые знания, обсуждают интересные упражнения и возвращаются к привычной работе. Но в реальных переговорах снова перебивают, теряют инициативу, избегают сложных вопросов и допускают те же ошибки.", "en": "Many corporate trainings end the same way: people gain new knowledge, discuss interesting exercises and go back to business as usual. In real negotiations they again interrupt, lose the initiative, avoid hard questions and repeat the same mistakes." },
+          { "ru": "BEHAVIORAL CASE LAB — практическая лаборатория, в которой сотрудники учатся на ситуациях из собственной рабочей практики. Мы не предлагаем универсальные сценарии общения. Мы берём реальные задачи компании и превращаем их в практические кейсы.", "en": "BEHAVIORAL CASE LAB is a practical lab where employees learn from situations in their own work. We don't offer universal scripts. We take the company's real challenges and turn them into practical cases." }
+        ],
+        "signatureTitle": { "ru": "Авторский формат «СТОП-КАДР → ПЕРЕЗАПУСК»", "en": "Signature format: STOP-FRAME → RESTART" },
+        "steps": [
+          { "key": "REAL CASE", "title": { "ru": "Реальная ситуация", "en": "Real situation" }, "text": { "ru": "Берём случай из практики: сложный клиент, конфликт, неудачные переговоры, претензия или управленческий разговор.", "en": "We take a case from practice: a difficult client, a conflict, failed negotiations, a complaint or a management conversation." } },
+          { "key": "BEHAVIOR DECODE", "title": { "ru": "Анализ поведения", "en": "Behaviour analysis" }, "text": { "ru": "Разбираем, что происходило в коммуникации: слова, действия, голос, взгляд, жесты, реакции и изменение хода разговора.", "en": "We break down what happened: words, actions, voice, gaze, gestures, reactions and shifts in the conversation." } },
+          { "key": "STOP-FRAME", "title": { "ru": "Остановка", "en": "Stop" }, "text": { "ru": "Находим момент, в котором поведение участника могло повлиять на дальнейшее развитие ситуации.", "en": "We find the moment where a participant's behaviour may have shaped how the situation developed." } },
+          { "key": "RESTART", "title": { "ru": "Перезапуск", "en": "Restart" }, "text": { "ru": "Повторяем эпизод с другой моделью поведения. Пробуем разные варианты и сравниваем, как меняется взаимодействие.", "en": "We replay the episode with a different behaviour model, try variations and compare how the interaction changes." } },
+          { "key": "FIELD TEST", "title": { "ru": "Проверка в работе", "en": "Field test" }, "text": { "ru": "Каждый участник получает конкретную задачу для применения нового навыка в реальной рабочей ситуации.", "en": "Each participant gets a specific task to apply the new skill in a real work situation." } }
+        ],
+        "params": [],
+        "gets": [
+          { "ru": "Практическую отработку рабочих ситуаций", "en": "Practical rehearsal of work situations" },
+          { "ru": "Разбор поведенческих привычек сотрудников", "en": "Review of employees' behavioural habits" },
+          { "ru": "Индивидуальные рекомендации участникам", "en": "Individual recommendations for participants" },
+          { "ru": "Карту сильных сторон команды и направлений развития", "en": "Map of team strengths and development areas" },
+          { "ru": "Практические задания для закрепления навыков", "en": "Practical assignments to lock in the skills" }
+        ],
+        "value": { "ru": "Сотрудники не просто знают, как нужно общаться. Они тренируются, видят свои ошибки и пробуют другие способы поведения до того, как столкнутся с подобной ситуацией в реальной работе.", "en": "Employees don't just know how to communicate. They practise, see their mistakes and try other behaviours before facing a similar situation at work." },
+        "price": 1900, "priceFrom": true,
+        "priceUnit": { "ru": "за тренинговый день · до 12 участников", "en": "per training day · up to 12 participants" },
         "featured": true
       },
       {
-        "id": "executive-teams",
-        "name": {
-          "ru": "Behavioral Intelligence for Executive Teams",
-          "en": "Behavioral Intelligence for Executive Teams"
-        },
-        "lead": {
-          "ru": "Диагностика + обучение + сопровождение руководителей и переговорщиков компании",
-          "en": "Diagnostics + training + advisory for your leaders and negotiators"
-        },
-        "duration": {
-          "ru": "1–3 месяца · группа до 8 + 1:1",
-          "en": "1–3 months · group of up to 8 + 1:1"
-        },
-        "price": 4800,
-        "priceFrom": true,
-        "features": [
-          {
-            "ru": "Диагностика BODY SCAN для каждого",
-            "en": "BODY SCAN for each participant"
-          },
-          {
-            "ru": "Практические модули на кейсах компании",
-            "en": "Practical modules built on company cases"
-          },
-          {
-            "ru": "Стресс-сценарии переговоров",
-            "en": "Negotiation stress scenarios"
-          },
-          {
-            "ru": "Повторная диагностика и метрики прогресса для HR",
-            "en": "Repeat diagnostics and progress metrics for HR"
-          }
+        "id": "corp-presence-strategy",
+        "num": "03",
+        "name": { "ru": "PRESENCE STRATEGY", "en": "PRESENCE STRATEGY" },
+        "sub": { "ru": "Симуляция и подготовка к важным встречам", "en": "Simulation and preparation for key meetings" },
+        "short": { "ru": "Проверяем готовность к сложным переговорам, моделируем поведение клиентов, возражения и неожиданные повороты разговора. Разрабатываем персональный план подготовки.", "en": "We test readiness for tough negotiations, simulate client behaviour, objections and unexpected turns, and build a personal preparation plan." },
+        "hook": { "ru": "Вы уверены, что ваш менеджер готов к переговорам с ключевым клиентом?", "en": "Are you sure your manager is ready to negotiate with a key client?" },
+        "intro": [
+          { "ru": "Знание продукта ещё не означает готовность к сложной встрече. Менеджер может успешно проводить обычные презентации, но теряться перед требовательным клиентом, не выдерживать давление по цене, терять инициативу после неудобного вопроса или не замечать, что собеседник перестал быть заинтересованным.", "en": "Knowing the product doesn't mean being ready for a tough meeting. A manager may do regular presentations well but freeze before a demanding client, crack under price pressure, lose the initiative after an awkward question or miss that the counterpart has lost interest." },
+          { "ru": "PRESENCE STRATEGY — подготовка к конкретной деловой ситуации через моделирование встречи и анализ поведения участника.", "en": "PRESENCE STRATEGY prepares for a specific business situation through meeting simulation and behaviour analysis." }
         ],
+        "signatureTitle": { "ru": "Behavioral Sales Stress Test — три раунда симуляции", "en": "Behavioral Sales Stress Test — three simulation rounds" },
+        "steps": [
+          { "key": "ROUND 01 · COMFORT ZONE", "title": { "ru": "Обычная встреча", "en": "Regular meeting" }, "text": { "ru": "Заинтересованный клиент. Проверяем, как менеджер устанавливает контакт, выявляет потребности и представляет предложение.", "en": "An interested client. We check how the manager builds contact, discovers needs and presents the offer." } },
+          { "key": "ROUND 02 · CHALLENGE", "title": { "ru": "Давление", "en": "Pressure" }, "text": { "ru": "Клиент сомневается, сравнивает цены, задаёт неудобные вопросы и выдвигает возражения. Проверяем реакцию под давлением.", "en": "The client doubts, compares prices, asks awkward questions and objects. We check the response under pressure." } },
+          { "key": "ROUND 03 · UNEXPECTED TURN", "title": { "ru": "Неожиданный поворот", "en": "Unexpected turn" }, "text": { "ru": "Клиент меняет условия, сообщает о конкурентном предложении или ставит под сомнение ценность продукта. Проверяем способность сохранять контакт и управлять разговором.", "en": "The client changes terms, mentions a competing offer or questions the product's value. We check the ability to keep contact and steer the conversation." } }
+        ],
+        "params": [
+          { "key": "CONTACT", "label": { "ru": "Установление контакта", "en": "Building contact" } },
+          { "key": "DISCOVERY", "label": { "ru": "Выявление потребностей", "en": "Discovering needs" } },
+          { "key": "PRESENCE", "label": { "ru": "Профессиональное присутствие", "en": "Professional presence" } },
+          { "key": "INFLUENCE", "label": { "ru": "Аргументация и представление ценности", "en": "Argumentation and value presentation" } },
+          { "key": "REACTION", "label": { "ru": "Реакция на давление и возражения", "en": "Response to pressure and objections" } },
+          { "key": "CONTROL", "label": { "ru": "Управление ходом встречи", "en": "Managing the meeting" } }
+        ],
+        "paramsNote": { "ru": "Менеджер не получает заранее все вопросы и повороты разговора. После симуляции проводится Behavioral SWOT — анализ сильных сторон, уязвимых мест, возможностей развития и ситуаций повышенного риска.", "en": "The manager doesn't get all the questions and turns in advance. After the simulation we run a Behavioral SWOT — strengths, vulnerabilities, development opportunities and high-risk situations." },
+        "gets": [
+          { "ru": "Видеозапись и экспертный разбор симуляции", "en": "Video recording and expert review of the simulation" },
+          { "ru": "Профиль поведенческой эффективности менеджера", "en": "The manager's behavioural effectiveness profile" },
+          { "ru": "Оценку по шести параметрам", "en": "Assessment across six parameters" },
+          { "ru": "SWOT-анализ", "en": "SWOT analysis" },
+          { "ru": "Рекомендации по подготовке к конкретным переговорам", "en": "Recommendations for specific negotiations" },
+          { "ru": "Индивидуальный план развития", "en": "Individual development plan" },
+          { "ru": "При необходимости — повторную симуляцию для оценки динамики", "en": "If needed — a repeat simulation to assess progress" }
+        ],
+        "value": { "ru": "Руководитель видит не только то, что менеджер знает, но и то, как он действует в сложной ситуации. Это дополнительная основа для подготовки сотрудников к работе с ключевыми клиентами и важными переговорами.", "en": "Leadership sees not only what the manager knows, but how they act in a tough situation — an additional basis for preparing people for key clients and negotiations." },
+        "price": 790, "priceFrom": true,
+        "priceUnit": { "ru": "за участника · от 3 участников — от 690 €", "en": "per participant · from 3 participants — from €690" },
         "featured": false
       },
       {
-        "id": "executive-advisory",
-        "name": {
-          "ru": "Executive Advisory",
-          "en": "Executive Advisory"
-        },
-        "lead": {
-          "ru": "Индивидуальное сопровождение первого лица или ключевого руководителя по заказу компании",
-          "en": "Individual advisory for a CEO or key executive, commissioned by the company"
-        },
-        "duration": {
-          "ru": "3 месяца · конфиденциально, NDA",
-          "en": "3 months · confidential, NDA"
-        },
-        "price": 2100,
-        "priceFrom": true,
-        "features": [
-          {
-            "ru": "Формат PRESENCE ADVISORY",
-            "en": "PRESENCE ADVISORY format"
-          },
-          {
-            "ru": "Подготовка к переговорам, советам директоров, выступлениям",
-            "en": "Prep for negotiations, board meetings and keynotes"
-          },
-          {
-            "ru": "Разбор реальных встреч",
-            "en": "Review of real meetings"
-          }
+        "id": "behavioral-advisory",
+        "num": "04",
+        "name": { "ru": "BEHAVIORAL ADVISORY", "en": "BEHAVIORAL ADVISORY" },
+        "sub": { "ru": "Индивидуальный консалтинг руководителей", "en": "Individual executive advisory" },
+        "short": { "ru": "Работаем с реальными управленческими ситуациями, переговорами и профессиональным присутствием собственника или руководителя.", "en": "We work with real management situations, negotiations and the professional presence of an owner or executive." },
+        "hook": { "ru": "Компетентность руководителя должна быть видна не только в его должности.", "en": "A leader's competence should be visible not only in their title." },
+        "intro": [
+          { "ru": "Руководителю приходится ежедневно влиять на людей: убеждать, принимать решения, разрешать конфликты, вести переговоры, представлять компанию и удерживать внимание команды. Но даже сильный профессионал может не замечать, как его привычная манера поведения воспринимается окружающими.", "en": "Every day a leader has to influence people: persuade, decide, resolve conflicts, negotiate, represent the company and hold the team's attention. Yet even a strong professional may not notice how their habitual manner comes across." },
+          { "ru": "Излишняя жёсткость может создавать дистанцию. Неуверенная подача — ослаблять убедительность решения. Непродуманная реакция на возражение — превращать рабочее обсуждение в конфликт. BEHAVIORAL ADVISORY — индивидуальный поведенческий консалтинг для собственников бизнеса, CEO и руководителей.", "en": "Excessive rigidity can create distance. Hesitant delivery can weaken a decision. An unconsidered response to an objection can turn a discussion into conflict. BEHAVIORAL ADVISORY is individual behavioural consulting for owners, CEOs and executives." }
         ],
-        "featured": false
-      },
-      {
-        "id": "keynote",
-        "name": {
-          "ru": "Keynote: невербальный фактор переговоров",
-          "en": "Keynote: the nonverbal factor in negotiations"
-        },
-        "lead": {
-          "ru": "Выступление для конференций, лидерских встреч и клиентских мероприятий — о том, что происходит до, во время и после слов",
-          "en": "A talk for conferences, leadership meetings and client events — about what happens before, during and after the words"
-        },
-        "duration": {
-          "ru": "60–90 минут",
-          "en": "60–90 minutes"
-        },
-        "price": 900,
-        "priceFrom": true,
-        "features": [
-          {
-            "ru": "Тема под вашу аудиторию",
-            "en": "Topic tailored to your audience"
-          },
-          {
-            "ru": "Живые демонстрации",
-            "en": "Live demonstrations"
-          },
-          {
-            "ru": "Чек-лист для участников",
-            "en": "Take-away checklist"
-          }
+        "signatureTitle": { "ru": "Что входит в работу", "en": "What the work includes" },
+        "steps": [
+          { "key": "01", "title": { "ru": "Профессиональное присутствие", "en": "Professional presence" }, "text": { "ru": "Анализ профессионального присутствия и поведенческого профиля.", "en": "Analysis of professional presence and behavioural profile." } },
+          { "key": "02", "title": { "ru": "Реальные ситуации", "en": "Real situations" }, "text": { "ru": "Разбор реальных переговоров, встреч и выступлений.", "en": "Review of real negotiations, meetings and talks." } },
+          { "key": "03", "title": { "ru": "Управленческая коммуникация", "en": "Management communication" }, "text": { "ru": "Работа с управленческой коммуникацией, развитие убедительности и способности удерживать внимание.", "en": "Work on management communication, persuasiveness and holding attention." } },
+          { "key": "04", "title": { "ru": "Сложные ситуации", "en": "Difficult situations" }, "text": { "ru": "Анализ реакций в сложных и конфликтных ситуациях; подготовка к важным встречам и публичным выступлениям.", "en": "Analysis of reactions in difficult and conflict situations; preparation for key meetings and public talks." } },
+          { "key": "05", "title": { "ru": "Практика и динамика", "en": "Practice and progress" }, "text": { "ru": "Практика и отслеживание изменений.", "en": "Practice and tracking of change." } }
         ],
+        "params": [],
+        "gets": [
+          { "ru": "Понимание того, как его поведение воспринимается окружающими", "en": "Understanding of how their behaviour is perceived" },
+          { "ru": "Осознание сильных сторон и повторяющихся поведенческих ограничений", "en": "Awareness of strengths and recurring behavioural limits" },
+          { "ru": "Индивидуальную модель профессионального присутствия", "en": "An individual model of professional presence" },
+          { "ru": "Практические инструменты для сложных коммуникаций", "en": "Practical tools for difficult communication" },
+          { "ru": "Персональную программу развития и сопровождение", "en": "A personal development program and support" }
+        ],
+        "value": { "ru": "Руководитель получает возможность осознанно управлять своим поведением в ситуациях, где особенно важны доверие, авторитет, убедительность и качество взаимодействия.", "en": "The leader gains the ability to consciously manage their behaviour where trust, authority, persuasiveness and quality of interaction matter most." },
+        "price": 3900, "priceFrom": true,
+        "priceUnit": { "ru": "за руководителя · программа 3 месяца", "en": "per executive · 3-month program" },
         "featured": false
       }
     ],
     "extras": [
-      {
-        "name": {
-          "ru": "Подготовка спикера к конференции, СМИ или питчу",
-          "en": "Speaker prep for a conference, media or pitch"
-        },
-        "price": 590,
-        "unit": {
-          "ru": "/пакет",
-          "en": "/package"
-        }
-      },
-      {
-        "name": {
-          "ru": "Коммуникационный партнёр компании (абонемент)",
-          "en": "Company communication partner (retainer)"
-        },
-        "price": 1500,
-        "unit": {
-          "ru": "/месяц",
-          "en": "/month"
-        }
-      }
+      { "name": { "ru": "Лекция или keynote для конференции и лидерской встречи (60–90 мин)", "en": "Talk or keynote for a conference or leadership meeting (60–90 min)" }, "price": 1500, "unit": { "ru": "от", "en": "from" } },
+      { "name": { "ru": "Мастер-класс для команды (2–3 часа)", "en": "Team masterclass (2–3 hours)" }, "price": 900, "unit": { "ru": "от", "en": "from" } },
+      { "name": { "ru": "Повторный замер динамики (Behavioral ROI) после программы", "en": "Repeat progress measurement (Behavioral ROI) after a program" }, "price": null, "unit": { "ru": "по запросу", "en": "on request" } }
     ]
   },
-  "process": {
-    "title": {
-      "ru": "Как начинается работа",
-      "en": "How we start"
-    },
-    "steps": [
-      {
-        "title": {
-          "ru": "Знакомство",
-          "en": "Intro call"
-        },
-        "text": {
-          "ru": "Бесплатная 20-минутная консультация: ваша задача, контекст и цена вопроса.",
-          "en": "A free 20-minute call: your goal, context and what's at stake."
-        }
-      },
-      {
-        "title": {
-          "ru": "Диагностика",
-          "en": "Diagnostics"
-        },
-        "text": {
-          "ru": "BODY SCAN: Perception Gap и Behavioral Profile по 7 параметрам.",
-          "en": "BODY SCAN: Perception Gap and a 7-parameter Behavioral Profile."
-        }
-      },
-      {
-        "title": {
-          "ru": "Маршрут",
-          "en": "Route"
-        },
-        "text": {
-          "ru": "Индивидуальный план под ваши ситуации высокой ставки.",
-          "en": "An individual plan for your high-stakes situations."
-        }
-      },
-      {
-        "title": {
-          "ru": "Практика",
-          "en": "Practice"
-        },
-        "text": {
-          "ru": "Тренировка, стресс-сценарии и проверка в реальной работе.",
-          "en": "Training, stress scenarios and testing in real work."
-        }
-      },
-      {
-        "title": {
-          "ru": "Результат",
-          "en": "Result"
-        },
-        "text": {
-          "ru": "Повторная диагностика и самостоятельное управление поведением.",
-          "en": "Repeat diagnostics and independent control of your behaviour."
-        }
-      }
+  "methodology": {
+    "title": { "ru": "Методология", "en": "Methodology" },
+    "subtitle": { "ru": "Behavioral Intelligence System основана на кинетике, анализе наблюдаемого невербального поведения и индивидуальной работе с человеком. Мы не оцениваем личность и не «читаем мысли» по жестам — мы работаем с тем, что можно наблюдать и изменить.", "en": "The Behavioral Intelligence System is based on kinesics, analysis of observable nonverbal behaviour and individual work. We don't assess personality or read minds from gestures — we work with what can be observed and changed." },
+    "toolsTitle": { "ru": "Шесть инструментов системы", "en": "Six tools of the system" },
+    "tools": [
+      { "key": "Perception Gap", "text": { "ru": "Разрыв между впечатлением, которое вы хотите производить, и тем, что видят окружающие.", "en": "The gap between the impression you want to make and what others see." } },
+      { "key": "State Management", "text": { "ru": "Устойчивость и управляемость поведения под нагрузкой и волнением.", "en": "Stability and control of behaviour under pressure and stress." } },
+      { "key": "Behavioral Gradients", "text": { "ru": "Интенсивность сигналов: уверенность без давления, авторитет без доминирования.", "en": "Signal intensity: confidence without pressure, authority without dominance." } },
+      { "key": "Interaction Awareness", "text": { "ru": "Контакт, дистанция, пространство и ритм взаимодействия с собеседником.", "en": "Contact, distance, space and rhythm of interaction." } },
+      { "key": "Behavioral Switch", "text": { "ru": "Осознанный выбор модели поведения под задачу и в неожиданных ситуациях.", "en": "Consciously choosing a behaviour model for the task and in unexpected situations." } },
+      { "key": "Behavioral Diary", "text": { "ru": "Наблюдение за собой в реальной работе и закрепление навыка.", "en": "Observing yourself at work and locking in the skill." } }
+    ],
+    "paramsTitle": { "ru": "Семь параметров диагностики — Behavioral Profile", "en": "Seven diagnostic parameters — Behavioral Profile" },
+    "params": [
+      { "key": "Trust", "label": { "ru": "доверие", "en": "trust" } },
+      { "key": "Confidence", "label": { "ru": "уверенность", "en": "confidence" } },
+      { "key": "Authority", "label": { "ru": "профессиональный авторитет", "en": "professional authority" } },
+      { "key": "Space Control", "label": { "ru": "управление пространством", "en": "space control" } },
+      { "key": "Naturalness", "label": { "ru": "естественность", "en": "naturalness" } },
+      { "key": "Energy", "label": { "ru": "энергетика поведения", "en": "behavioural energy" } },
+      { "key": "Congruence", "label": { "ru": "согласованность сигналов", "en": "signal congruence" } }
+    ],
+    "principlesTitle": { "ru": "Принципы работы", "en": "Principles" },
+    "principles": [
+      { "ru": "Не существует одной правильной модели поведения для всех ситуаций — есть инструменты, которые важно уметь выбирать.", "en": "There is no single right behaviour model for every situation — there are tools you learn to choose." },
+      { "ru": "Человек не повторяет за экспертом движения, а учится понимать своё тело, наблюдать и самостоятельно принимать решения.", "en": "You don't copy the expert's movements — you learn to understand your body, observe and make your own decisions." },
+      { "ru": "Работа строится на реальных ситуациях клиента, а не на абстрактных упражнениях.", "en": "The work is built on the client's real situations, not abstract exercises." },
+      { "ru": "Мы не обещаем полного контроля над восприятием окружающих — мы развиваем управляемость собственного поведения.", "en": "We don't promise full control over how others perceive you — we develop control over your own behaviour." }
     ]
   },
   "about": {
-    "title": {
-      "ru": "Татьяна Кирьянова",
-      "en": "Tatyana Kiriyanova"
-    },
-    "role": {
-      "ru": "Behavioral Intelligence Strategist. Эксперт по невербальным стратегиям и управлению восприятием. Автор Behavioral Intelligence System.",
-      "en": "Behavioral Intelligence Strategist. Expert in nonverbal strategy and perception management. Author of the Behavioral Intelligence System."
-    },
+    "title": { "ru": "Татьяна Кирьянова", "en": "Tatiana Kiriyanova" },
+    "role": { "ru": "Эксперт по невербальной коммуникации и управлению восприятием. Автор Behavioral Intelligence System.", "en": "Expert in nonverbal communication and perception management. Author of the Behavioral Intelligence System." },
+    "lead": { "ru": "Ваше присутствие говорит о вас больше, чем вы думаете.", "en": "Your presence says more about you than you think." },
     "paragraphs": [
-      {
-        "ru": "Мой подход — соединить наблюдение, анализ и практику. Не просто объяснить, какое поведение производит впечатление, а помочь человеку увидеть собственные модели, научиться ими управлять и применять новые навыки в работе.",
-        "en": "My approach combines observation, analysis and practice. Not just explaining which behaviour makes an impression, but helping you see your own patterns, learn to steer them and use new skills at work."
-      },
-      {
-        "ru": "Более 15 лет я работала в международной корпоративной среде: закупки, управление поставщиками, проекты, переговоры и взаимодействие с подразделениями крупных компаний. Поэтому я смотрю на коммуникацию не только с позиции движений и жестов, но и с позиции реальных деловых задач и цены решений.",
-        "en": "For more than 15 years I worked in international corporations — procurement, supplier management, projects, negotiations and cross-functional work in large companies. So I see communication not only through movement and gesture, but through real business problems and the cost of decisions."
-      },
-      {
-        "ru": "Я объединяю профессиональную подготовку в кинетике, педагогическую базу и практику индивидуальной работы. Для каждого клиента проектируется индивидуальный маршрут: человек не повторяет за мной движения, а учится понимать своё тело, наблюдать за окружающими и самостоятельно принимать решения.",
-        "en": "I combine professional training in kinesics, a teaching background and hands-on individual work. Every client gets an individual route: you don't copy my movements — you learn to understand your body, observe others and make your own decisions."
-      }
+      { "ru": "Вы можете быть профессионалом высокого уровня, обладать сильной экспертизой, принимать стратегические решения и добиваться результатов. Но то, как вас воспринимают окружающие, не всегда соответствует тому, что вы действительно представляете собой.", "en": "You may be a top-level professional with strong expertise, making strategic decisions and getting results. But how others perceive you doesn't always match who you really are." },
+      { "ru": "Я помогаю сделать невербальное поведение осознанным инструментом коммуникации — чтобы окружающие лучше считывали вашу профессиональную силу, а вы сами чувствовали уверенность и свободу в общении.", "en": "I help make nonverbal behaviour a conscious communication instrument — so others read your professional strength more clearly and you feel confident and free." }
     ],
-    "experienceTitle": {
-      "ru": "Корпоративный опыт",
-      "en": "Corporate experience"
-    },
-    "companies": [
-      "Heineken",
-      "RUSAL",
-      "Power Machines"
+    "approachTitle": { "ru": "Мой подход", "en": "My approach" },
+    "approach": [
+      { "ru": "Мой подход — соединить наблюдение, анализ и практику. Не просто объяснить, какое поведение производит впечатление, а помочь человеку увидеть его собственные модели, научиться ими управлять и применять новые навыки в работе.", "en": "My approach combines observation, analysis and practice. Not just explaining which behaviour makes an impression, but helping you see your own patterns, learn to steer them and apply new skills at work." },
+      { "ru": "Я объединяю профессиональную подготовку в кинетике, практический опыт индивидуальной работы и понимание бизнес-среды. В работе я не использую универсальные рецепты: для каждого клиента проектируется индивидуальный маршрут — от анализа привычного поведения до освоения новых способов взаимодействия.", "en": "I combine professional training in kinesics, hands-on individual work and an understanding of business. I don't use universal recipes: every client gets an individual route — from analysing habitual behaviour to mastering new ways of interacting." },
+      { "ru": "Человек не просто повторяет за мной движения. Он учится понимать своё тело, наблюдать за окружающими, исследовать варианты поведения, проверять их в реальной жизни и самостоятельно принимать решения.", "en": "You don't simply copy my movements. You learn to understand your body, observe others, explore behaviour options, test them in real life and make your own decisions." }
     ],
-    "facts": [
-      {
-        "ru": "Международные переговоры и закупки",
-        "en": "International negotiations and procurement"
-      },
-      {
-        "ru": "Амбассадор деловых и нетворкинг-мероприятий в Вильнюсе",
-        "en": "Ambassador at business & networking events in Vilnius"
-      },
-      {
-        "ru": "Работа на русском и английском",
-        "en": "Works in Russian and English"
-      }
+    "experienceTitle": { "ru": "Международный корпоративный опыт", "en": "International corporate experience" },
+    "experienceText": { "ru": "Более 15 лет я работала в международной корпоративной среде и занималась закупками, управлением поставщиками, проектами и взаимодействием с различными подразделениями крупных компаний. Этот опыт позволяет мне смотреть на коммуникацию не только с позиции движений и жестов, но и с позиции реальных деловых задач.", "en": "For more than 15 years I worked in international corporations in procurement, supplier management, projects and cross-functional work in large companies. This lets me see communication not only through movement and gesture, but through real business tasks." },
+    "companiesLabel": { "ru": "Карьера в компаниях (место работы, не клиенты консалтинга):", "en": "Career in companies (employers, not consulting clients):" },
+    "companies": ["Heineken", "RUSAL", "Power Machines"],
+    "pillarsTitle": { "ru": "Три основы", "en": "Three foundations" },
+    "pillars": [
+      { "title": { "ru": "Корпоративный опыт", "en": "Corporate experience" }, "text": { "ru": "15+ лет в международных компаниях: переговоры, закупки, проекты.", "en": "15+ years in international companies: negotiations, procurement, projects." } },
+      { "title": { "ru": "Кинетика", "en": "Kinesics" }, "text": { "ru": "Профессиональная подготовка в анализе невербального поведения.", "en": "Professional training in analysing nonverbal behaviour." } },
+      { "title": { "ru": "Авторская система", "en": "Proprietary system" }, "text": { "ru": "Behavioral Intelligence System: тело, смыслы, стратегия.", "en": "Behavioral Intelligence System: body, meaning, strategy." } }
     ],
-    "quote": {
-      "ru": "Я не меняю вашу личность. Я помогаю раскрыть возможности вашего поведения.",
-      "en": "I don't change your personality. I help unlock what your behaviour is capable of."
-    }
+    "quote": { "ru": "Я не меняю вашу личность. Я помогаю вам раскрыть возможности вашего поведения.", "en": "I don't change your personality. I help you unlock what your behaviour is capable of." }
   },
-  "cta": {
-    "title": {
-      "ru": "Ваши компетенции заслуживают того, чтобы их не только слышали, но и видели.",
-      "en": "Your competence deserves to be not only heard, but seen."
-    },
-    "text": {
-      "ru": "Первый шаг — увидеть, что именно вы транслируете окружающим сейчас.",
-      "en": "The first step is to see what you are signalling to others right now."
-    },
-    "button": {
-      "ru": "Начать с BODY SCAN",
-      "en": "Start with a BODY SCAN"
-    }
+  "cases": {
+    "title": { "ru": "Cases & Results", "en": "Cases & Results" },
+    "subtitle": { "ru": "Индивидуальные и корпоративные кейсы публикуются только с согласия клиентов и без раскрытия конфиденциальной информации.", "en": "Individual and corporate cases are published only with clients' consent and without disclosing confidential information." },
+    "empty": { "ru": "Раздел готовится: публикация первых кейсов согласовывается с клиентами. Мы не публикуем вымышленные истории, отзывы и цифры.", "en": "This section is in preparation: publication of the first cases is being agreed with clients. We never publish invented stories, testimonials or figures." },
+    "structureTitle": { "ru": "Как устроен каждый кейс", "en": "How each case is structured" },
+    "structure": [
+      { "ru": "Контекст", "en": "Context" },
+      { "ru": "Запрос", "en": "Request" },
+      { "ru": "Исходная ситуация", "en": "Starting point" },
+      { "ru": "Диагностика", "en": "Diagnostics" },
+      { "ru": "Проведённая работа", "en": "Work done" },
+      { "ru": "Наблюдаемые изменения", "en": "Observed changes" },
+      { "ru": "Обратная связь клиента", "en": "Client feedback" }
+    ],
+    "items": []
   },
   "media": {
-    "title": {
-      "ru": "Медиа и события",
-      "en": "Media & events"
-    },
-    "subtitle": {
-      "ru": "Выступления, эфиры, интервью и мероприятия",
-      "en": "Talks, live streams, interviews and events"
-    },
+    "title": { "ru": "Медиа и выступления", "en": "Media & speaking" },
+    "subtitle": { "ru": "Выступления, эфиры, интервью и мероприятия", "en": "Talks, live streams, interviews and events" },
+    "emptyPhoto": { "ru": "Фото мероприятия будет добавлено", "en": "Event photo coming soon" },
     "items": [
-      {
-        "id": "m1",
-        "type": "event",
-        "date": "2026-10-15",
-        "image": "/img/wide.webp",
-        "url": "https://t.me/SuccessCodesKinetics",
-        "video": "",
-        "title": {
-          "ru": "Саммит иностранных инвесторов, Вильнюс",
-          "en": "Foreign Investors Summit, Vilnius"
-        },
-        "text": {
-          "ru": "Нетворкинг, деловые знакомства и невербальная сторона первого контакта с инвесторами.",
-          "en": "Networking, business connections and the nonverbal side of first contact with investors."
-        }
-      },
-      {
-        "id": "m2",
-        "type": "event",
-        "date": "2026-10-29",
-        "image": "/img/blazer-standing.webp",
-        "url": "https://t.me/SuccessCodesKinetics",
-        "video": "",
-        "title": {
-          "ru": "Деловой нетворкинг: амбассадор встречи",
-          "en": "Business networking night: event ambassador"
-        },
-        "text": {
-          "ru": "Как открытая поза и тёплый взгляд превращают знакомство в партнёрство.",
-          "en": "How open posture and a warm gaze turn an introduction into a partnership."
-        }
-      },
-      {
-        "id": "m3",
-        "type": "live",
-        "date": "2026-11-05",
-        "image": "/img/media-creator.webp",
-        "url": "https://t.me/SuccessCodesKinetics",
-        "video": "",
-        "title": {
-          "ru": "Эфир: осанка и внутренний стержень",
-          "en": "Live: posture and inner backbone"
-        },
-        "text": {
-          "ru": "Почему уверенность начинается с вертикали и как поза меняет состояние.",
-          "en": "Why confidence starts with your vertical and how posture changes your state."
-        }
-      }
-    ]
-  },
-  "testimonials": [],
-  "faq": [
-    {
-      "q": {
-        "ru": "Это тренинг по языку тела?",
-        "en": "Is this body language training?"
-      },
-      "a": {
-        "ru": "Нет. Я не учу «правильным позам». Работа строится вокруг ваших реальных ситуаций высокой ставки — переговоров, встреч, выступлений — и того, как ваше поведение влияет на решения других людей.",
-        "en": "No. I don't teach \"correct poses\". The work revolves around your real high-stakes situations — negotiations, meetings, talks — and how your behaviour affects other people's decisions."
-      }
-    },
-    {
-      "q": {
-        "ru": "Что такое кинетика и при чём здесь Behavioral Intelligence?",
-        "en": "What is kinesics and how does it relate to Behavioral Intelligence?"
-      },
-      "a": {
-        "ru": "Кинетика изучает выразительные движения: позу, жесты, мимику, взгляд, дистанцию и темп. Behavioral Intelligence System использует её как основу, но идёт дальше: от наблюдения к стратегии поведения под конкретную задачу.",
-        "en": "Kinesics studies expressive movement: posture, gesture, facial expression, gaze, distance and tempo. The Behavioral Intelligence System builds on it but goes further — from observation to a behavioural strategy for a specific goal."
-      }
-    },
-    {
-      "q": {
-        "ru": "Можно ли работать онлайн?",
-        "en": "Can we work online?"
-      },
-      "a": {
-        "ru": "Да. Видеоанализ, упражнения и репетиции проходят по видеосвязи. Офлайн-встречи возможны в Вильнюсе и на выездах.",
-        "en": "Yes. Video analysis, drills and rehearsals happen over video call. In-person sessions are available in Vilnius and on location."
-      }
-    },
-    {
-      "q": {
-        "ru": "Как быстро будет результат?",
-        "en": "How fast will I see results?"
-      },
-      "a": {
-        "ru": "Уже после BODY SCAN вы видите, что транслируете, и знаете, что менять. Устойчивый навык формируется в PRESENCE CODE за 5 сессий, к конкретной встрече готовимся за 3.",
-        "en": "Right after a BODY SCAN you see what you signal and know what to change. A stable skill forms in PRESENCE CODE over 5 sessions; we prepare for a specific meeting in 3."
-      }
-    },
-    {
-      "q": {
-        "ru": "Работаете ли вы с компаниями по договору?",
-        "en": "Do you contract with companies?"
-      },
-      "a": {
-        "ru": "Да: договор, счёт, NDA по запросу. Программа и стоимость фиксируются после брифа с CEO или HR.",
-        "en": "Yes: contract, invoice and NDA on request. Program and price are fixed after a brief with the CEO or HR."
-      }
+      { "id": "m1", "type": "event", "date": "", "image": "", "url": "https://t.me/SuccessCodesKinetics", "video": "", "title": { "ru": "Саммит иностранных инвесторов, Вильнюс", "en": "Foreign Investors Summit, Vilnius" }, "text": { "ru": "Участие в деловой программе и нетворкинге.", "en": "Participation in the business programme and networking." } },
+      { "id": "m2", "type": "event", "date": "", "image": "", "url": "https://t.me/SuccessCodesKinetics", "video": "", "title": { "ru": "Деловой нетворкинг в Вильнюсе: амбассадор встречи", "en": "Business networking in Vilnius: event ambassador" }, "text": { "ru": "Роль амбассадора деловой встречи.", "en": "Event ambassador role." } }
+    ],
+    "speaker": {
+      "title": { "ru": "Пригласить эксперта выступить", "en": "Invite the expert to speak" },
+      "text": { "ru": "Для организаторов конференций, бизнес-клубов, лидерских встреч и корпоративных мероприятий. Выступление адаптируется под аудиторию и формат: keynote, лекция, мастер-класс или панельная дискуссия, на русском или английском.", "en": "For organisers of conferences, business clubs, leadership meetings and corporate events. The talk is tailored to the audience and format: keynote, lecture, masterclass or panel, in Russian or English." },
+      "topicsTitle": { "ru": "Темы выступлений", "en": "Speaking topics" },
+      "topics": [
+        { "ru": "Невербальный фактор переговоров: что происходит до, во время и после слов", "en": "The nonverbal factor in negotiations: what happens before, during and after the words" },
+        { "ru": "Executive Presence: как компетентность становится видимой", "en": "Executive Presence: how competence becomes visible" },
+        { "ru": "Поведение под давлением: что видит клиент, когда звучит возражение", "en": "Behaviour under pressure: what the client sees when an objection comes" },
+        { "ru": "Behavior. Perception. Performance. — авторская система управления восприятием", "en": "Behavior. Perception. Performance. — a system for managing perception" }
+      ],
+      "kitTitle": { "ru": "Материалы для организаторов", "en": "Materials for organisers" },
+      "kit": [
+        { "ru": "Биография и фото эксперта", "en": "Speaker bio and photos" },
+        { "ru": "Описание тем и форматов", "en": "Topics and formats" },
+        { "ru": "Технический райдер", "en": "Technical rider" }
+      ],
+      "cta": { "ru": "Пригласить выступить", "en": "Invite to speak" }
     }
+  },
+  "contact": {
+    "title": { "ru": "Обсудим вашу задачу", "en": "Let's discuss your challenge" },
+    "text": { "ru": "Расскажите, какую профессиональную или коммуникационную задачу вы хотите решить. Я предложу подходящий формат индивидуальной работы или корпоративного консалтинга.", "en": "Tell me which professional or communication challenge you want to solve. I'll suggest the right format of individual work or corporate consulting." }
+  },
+  "faq": [
+    { "q": { "ru": "Это тренинг по языку тела?", "en": "Is this body language training?" }, "a": { "ru": "Нет. Работа строится вокруг ваших реальных ситуаций — переговоров, встреч, выступлений — и того, как поведение влияет на восприятие. Мы не учим «правильным позам» и не оцениваем личность.", "en": "No. The work revolves around your real situations — negotiations, meetings, talks — and how behaviour affects perception. We don't teach \"correct poses\" or assess personality." } },
+    { "q": { "ru": "С какой программы начать?", "en": "Which program should I start with?" }, "a": { "ru": "Рекомендуемая точка входа — BODY SCAN, но она не обязательна: если впереди конкретная встреча, можно сразу выбрать PRESENCE STRATEGY.", "en": "BODY SCAN is the recommended entry point, but not mandatory: with a specific meeting ahead you can go straight to PRESENCE STRATEGY." } },
+    { "q": { "ru": "Можно ли работать онлайн?", "en": "Can we work online?" }, "a": { "ru": "Да. Видеоанализ, упражнения и репетиции проходят по видеосвязи. Офлайн-встречи возможны в Вильнюсе и на выездах.", "en": "Yes. Video analysis, exercises and rehearsals happen over video call. In-person sessions are available in Vilnius and on location." } },
+    { "q": { "ru": "Гарантируете ли вы результат переговоров?", "en": "Do you guarantee negotiation results?" }, "a": { "ru": "Нет. Никто не может гарантировать исход переговоров или полный контроль над восприятием окружающих. Мы развиваем осознанность и управляемость вашего поведения и отслеживаем его динамику.", "en": "No. Nobody can guarantee the outcome of negotiations or full control over how others perceive you. We develop awareness and control of your behaviour and track its progress." } },
+    { "q": { "ru": "Работаете ли вы с компаниями по договору?", "en": "Do you contract with companies?" }, "a": { "ru": "Да: договор, счёт, NDA по запросу. Формат и стоимость фиксируются в корпоративном предложении после брифа.", "en": "Yes: contract, invoice and NDA on request. Format and price are fixed in a corporate proposal after a brief." } }
   ],
   "bot": {
-    "name": {
-      "ru": "Цифровой консультант Татьяны",
-      "en": "Tatyana's digital consultant"
-    },
-    "greeting": {
-      "ru": "Здравствуйте! Я цифровой ассистент Татьяны Кирьяновой. Помогу понять, где ваше поведение может стоить вам влияния или сделок, подберу формат работы и запишу на бесплатную консультацию. Какая ситуация для вас сейчас важнее всего?",
-      "en": "Hello! I'm Tatyana Kiriyanova's digital assistant. I'll help you see where your behaviour may be costing you influence or deals, suggest a format and book a free consultation. Which situation matters most to you right now?"
-    },
+    "name": { "ru": "BIS Assistant", "en": "BIS Assistant" },
+    "note": { "ru": "Цифровой помощник по выбору программы. Это не Татьяна Кирьянова: помощник не проводит диагностику и не даёт гарантий.", "en": "A digital assistant for choosing a program. This is not Tatiana Kiriyanova: the assistant doesn't diagnose or give guarantees." },
+    "greeting": { "ru": "Здравствуйте! Я BIS Assistant — цифровой помощник по выбору программы Behavioral Intelligence System. Подскажу, какой формат подходит под вашу задачу, и помогу передать запрос Татьяне. Вы ищете работу для себя или для компании?", "en": "Hello! I'm BIS Assistant — a digital helper for choosing a Behavioral Intelligence System program. I'll suggest a format for your task and help pass your request to Tatiana. Are you looking for yourself or for a company?" },
     "quick": [
-      {
-        "ru": "Важные переговоры",
-        "en": "Important negotiations"
-      },
-      {
-        "ru": "Выступление или встреча с инвестором",
-        "en": "A talk or investor meeting"
-      },
-      {
-        "ru": "Для команды / компании",
-        "en": "For my team / company"
-      },
-      {
-        "ru": "Сколько стоит?",
-        "en": "How much does it cost?"
-      }
+      { "ru": "Для себя", "en": "For myself" },
+      { "ru": "Для компании", "en": "For a company" },
+      { "ru": "Важная встреча скоро", "en": "Important meeting soon" },
+      { "ru": "Сколько стоит?", "en": "How much does it cost?" }
+    ]
+  },
+  "privacy": {
+    "title": { "ru": "Политика конфиденциальности", "en": "Privacy policy" },
+    "updated": "2026-11-28",
+    "sections": [
+      { "h": { "ru": "Кто обрабатывает данные", "en": "Who processes the data" }, "p": { "ru": "Оператор персональных данных — Татьяна Кирьянова (реквизиты будут указаны после регистрации). Связь по вопросам данных — через контакты на сайте.", "en": "The data controller is Tatiana Kiriyanova (business details to be added). Contact on data matters via the contacts on this site." } },
+      { "h": { "ru": "Какие данные мы собираем", "en": "What we collect" }, "p": { "ru": "Имя, контакт (телефон, e-mail или мессенджер), название компании, текст запроса и переписку с цифровым помощником — только то, что вы сами указываете в формах и чате.", "en": "Name, contact (phone, e-mail or messenger), company name, your request and chat with the digital assistant — only what you provide in forms and chat." } },
+      { "h": { "ru": "Зачем", "en": "Why" }, "p": { "ru": "Чтобы ответить на ваш запрос и подготовить предложение. Правовое основание — ваше согласие (ст. 6(1)(a) GDPR) и подготовка договора по вашему запросу (ст. 6(1)(b) GDPR).", "en": "To respond to your request and prepare a proposal. Legal basis: your consent (Art. 6(1)(a) GDPR) and steps prior to a contract at your request (Art. 6(1)(b) GDPR)." } },
+      { "h": { "ru": "Передача и хранение", "en": "Sharing and storage" }, "p": { "ru": "Данные не продаются и не передаются третьим лицам для маркетинга. Для доставки заявок используется Telegram, для ответов цифрового помощника — поставщик ИИ-сервиса. Заявки хранятся не дольше 24 месяцев, если не заключён договор.", "en": "Data is never sold or shared for marketing. Telegram is used to deliver requests and an AI provider powers the digital assistant. Requests are kept no longer than 24 months unless a contract is concluded." } },
+      { "h": { "ru": "Ваши права", "en": "Your rights" }, "p": { "ru": "Вы можете запросить доступ к своим данным, их исправление или удаление, отозвать согласие и подать жалобу в надзорный орган (в Литве — Государственная инспекция по защите данных).", "en": "You may request access, correction or deletion of your data, withdraw consent and lodge a complaint with a supervisory authority (in Lithuania — the State Data Protection Inspectorate)." } }
     ]
   }
 }

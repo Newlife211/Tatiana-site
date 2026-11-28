@@ -1,4 +1,4 @@
-# Tatyana Kiriyanova — Behavioral Intelligence System (сайт)
+# Tatiana Kiriyanova — Behavioral Intelligence System (сайт)
 
 Двуязычный (RU/EN) продающий сайт эксперта по кинетике с ИИ-консультантом, онлайн-заказом, отправкой заявок в Telegram, админ-панелью и автопостингом в соцсети.
 
